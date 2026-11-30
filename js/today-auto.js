@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-11-28",
-  "generated": "2026-11-28T03:37:34.296Z",
-  "icao": "ZGGG",
+  "date": "2026-11-30",
+  "generated": "2026-11-30T03:00:17.531Z",
+  "icao": "VHHH",
   "picks": [
     {
-      "icao": "ZGGG",
+      "icao": "VHHH",
       "role": "hub",
-      "name": "Guangzhou Baiyun International Airport",
-      "city": "Guangzhou (Huadu)",
-      "country": "CN",
-      "elev": 15,
+      "name": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "HK",
+      "elev": 9,
       "rwy": 3800,
-      "score": 110.3,
-      "weather": {
-        "text": "大部晴朗",
-        "temp": 23,
-        "cloud": 46,
-        "vis": 21500,
-        "wind": 11,
-        "isDay": true,
-        "code": 1
-      },
-      "photo": "images/airports/ZGGG.jpg"
-    },
-    {
-      "icao": "CYVP",
-      "role": "challenge",
-      "name": "Kuujjuaq Airport",
-      "city": "Kuujjuaq",
-      "country": "CA",
-      "elev": 39,
-      "rwy": 1829,
-      "score": 102.3,
+      "score": 125,
       "weather": {
         "text": "晴",
-        "temp": -17,
-        "cloud": 0,
-        "vis": 85540,
-        "wind": 8,
-        "isDay": false,
+        "temp": 23,
+        "cloud": 8,
+        "vis": 21320,
+        "wind": 11,
+        "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-11-28/CYVP.jpg"
+      "photo": "images/picks/2026-11-30/VHHH.jpg"
     },
     {
-      "icao": "PAJN",
-      "role": "scenic",
-      "name": "Juneau International Airport",
-      "city": "Juneau",
-      "country": "US",
-      "elev": 6,
-      "rwy": 2700,
-      "score": 9.5,
+      "icao": "ZULS",
+      "role": "challenge",
+      "name": "Lhasa Gonggar International Airport",
+      "city": "Shannan (Gonggar)",
+      "country": "CN",
+      "elev": 3570,
+      "rwy": 4000,
+      "score": 83,
       "weather": {
-        "text": "毛毛雨",
+        "text": "晴",
         "temp": 5,
-        "cloud": 100,
-        "vis": 8880,
-        "wind": 12,
-        "isDay": false,
-        "code": 51
+        "cloud": 1,
+        "vis": 15020,
+        "wind": 3,
+        "isDay": true,
+        "code": 0
       },
-      "photo": "images/airports/PAJN.jpg"
+      "photo": "images/airports/ZULS.jpg"
+    },
+    {
+      "icao": "CYDF",
+      "role": "scenic",
+      "name": "Deer Lake Airport",
+      "city": "Deer Lake",
+      "country": "CA",
+      "elev": 22,
+      "rwy": 2440,
+      "score": 58.8,
+      "weather": {
+        "text": "阴",
+        "temp": -3,
+        "cloud": 100,
+        "vis": 51500,
+        "wind": 4,
+        "isDay": false,
+        "code": 3
+      },
+      "photo": "images/picks/2026-11-30/CYDF.jpg"
     }
   ],
   "history": [
-    "ZWWW",
-    "VQPR",
-    "EKCH",
     "VCBI",
     "HAAB",
     "CYQQ",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "CYXY",
     "ZGGG",
     "CYVP",
-    "PAJN"
+    "PAJN",
+    "VHHH",
+    "ZULS",
+    "CYDF"
   ]
 };
