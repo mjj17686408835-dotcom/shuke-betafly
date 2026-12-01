@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-11-30",
-  "generated": "2026-11-30T03:00:17.531Z",
-  "icao": "VHHH",
+  "date": "2026-12-01",
+  "generated": "2026-12-01T10:16:42.756Z",
+  "icao": "LHBP",
   "picks": [
     {
-      "icao": "VHHH",
+      "icao": "LHBP",
       "role": "hub",
-      "name": "Hong Kong International Airport",
-      "city": "Hong Kong",
-      "country": "HK",
-      "elev": 9,
-      "rwy": 3800,
-      "score": 125,
+      "name": "Budapest Liszt Ferenc International Airport",
+      "city": "Budapest",
+      "country": "HU",
+      "elev": 151,
+      "rwy": 3707,
+      "score": 118.4,
       "weather": {
         "text": "晴",
-        "temp": 23,
-        "cloud": 8,
-        "vis": 21320,
-        "wind": 11,
-        "isDay": true,
-        "code": 0
-      },
-      "photo": "images/picks/2026-11-30/VHHH.jpg"
-    },
-    {
-      "icao": "ZULS",
-      "role": "challenge",
-      "name": "Lhasa Gonggar International Airport",
-      "city": "Shannan (Gonggar)",
-      "country": "CN",
-      "elev": 3570,
-      "rwy": 4000,
-      "score": 83,
-      "weather": {
-        "text": "晴",
-        "temp": 5,
-        "cloud": 1,
-        "vis": 15020,
-        "wind": 3,
-        "isDay": true,
-        "code": 0
-      },
-      "photo": "images/airports/ZULS.jpg"
-    },
-    {
-      "icao": "CYDF",
-      "role": "scenic",
-      "name": "Deer Lake Airport",
-      "city": "Deer Lake",
-      "country": "CA",
-      "elev": 22,
-      "rwy": 2440,
-      "score": 58.8,
-      "weather": {
-        "text": "阴",
-        "temp": -3,
-        "cloud": 100,
-        "vis": 51500,
+        "temp": -1,
+        "cloud": 0,
+        "vis": 41860,
         "wind": 4,
-        "isDay": false,
-        "code": 3
+        "isDay": true,
+        "code": 0
       },
-      "photo": "images/picks/2026-11-30/CYDF.jpg"
+      "photo": "images/picks/2026-12-01/LHBP.jpg"
+    },
+    {
+      "icao": "VQPR",
+      "role": "challenge",
+      "name": "Paro International Airport",
+      "city": "Paro",
+      "country": "BT",
+      "elev": 2245,
+      "rwy": 2265,
+      "score": 127.4,
+      "weather": {
+        "text": "晴",
+        "temp": 15,
+        "cloud": 13,
+        "vis": 24520,
+        "wind": 7,
+        "isDay": true,
+        "code": 0
+      },
+      "photo": "images/airports/VQPR.jpg"
+    },
+    {
+      "icao": "EGPC",
+      "role": "scenic",
+      "name": "Wick John O'Groats Airport",
+      "city": "Wick",
+      "country": "GB",
+      "elev": 38,
+      "rwy": 1831,
+      "score": 31.5,
+      "weather": {
+        "text": "毛毛雨",
+        "temp": 13,
+        "cloud": 100,
+        "vis": 14960,
+        "wind": 17,
+        "isDay": true,
+        "code": 53
+      },
+      "photo": "images/picks/2026-12-01/EGPC.jpg"
     }
   ],
   "history": [
-    "VCBI",
-    "HAAB",
-    "CYQQ",
     "ZSSS",
     "KASE",
     "CYOA",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "PAJN",
     "VHHH",
     "ZULS",
-    "CYDF"
+    "CYDF",
+    "LHBP",
+    "VQPR",
+    "EGPC"
   ]
 };
