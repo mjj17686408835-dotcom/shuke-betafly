@@ -3,49 +3,49 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-01",
-  "generated": "2026-12-01T10:16:42.756Z",
-  "icao": "LHBP",
+  "date": "2026-12-03",
+  "generated": "2026-12-02T17:05:32.859Z",
+  "icao": "KJFK",
   "picks": [
     {
-      "icao": "LHBP",
+      "icao": "KJFK",
       "role": "hub",
-      "name": "Budapest Liszt Ferenc International Airport",
-      "city": "Budapest",
-      "country": "HU",
-      "elev": 151,
-      "rwy": 3707,
-      "score": 118.4,
+      "name": "John F. Kennedy International Airport",
+      "city": "New York",
+      "country": "US",
+      "elev": 4,
+      "rwy": 4423,
+      "score": 117,
       "weather": {
         "text": "晴",
-        "temp": -1,
-        "cloud": 0,
-        "vis": 41860,
-        "wind": 4,
+        "temp": 8,
+        "cloud": 3,
+        "vis": 35000,
+        "wind": 2,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-01/LHBP.jpg"
+      "photo": "images/picks/2026-12-03/KJFK.jpg"
     },
     {
-      "icao": "VQPR",
+      "icao": "MGGT",
       "role": "challenge",
-      "name": "Paro International Airport",
-      "city": "Paro",
-      "country": "BT",
-      "elev": 2245,
-      "rwy": 2265,
-      "score": 127.4,
+      "name": "La Aurora International Airport",
+      "city": "Guatemala City",
+      "country": "GT",
+      "elev": 1509,
+      "rwy": 2987,
+      "score": 116.1,
       "weather": {
         "text": "晴",
-        "temp": 15,
-        "cloud": 13,
-        "vis": 24520,
-        "wind": 7,
+        "temp": 22,
+        "cloud": 18,
+        "vis": 51380,
+        "wind": 17,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/airports/VQPR.jpg"
+      "photo": "images/picks/2026-12-03/MGGT.jpg"
     },
     {
       "icao": "EGPC",
@@ -55,23 +55,20 @@ const TODAY_AUTO = {
       "country": "GB",
       "elev": 38,
       "rwy": 1831,
-      "score": 31.5,
+      "score": 32.3,
       "weather": {
-        "text": "毛毛雨",
-        "temp": 13,
-        "cloud": 100,
-        "vis": 14960,
-        "wind": 17,
-        "isDay": true,
-        "code": 53
+        "text": "晴",
+        "temp": 5,
+        "cloud": 0,
+        "vis": 34180,
+        "wind": 15,
+        "isDay": false,
+        "code": 0
       },
-      "photo": "images/picks/2026-12-01/EGPC.jpg"
+      "photo": "images/picks/2026-12-03/EGPC.jpg"
     }
   ],
   "history": [
-    "ZSSS",
-    "KASE",
-    "CYOA",
     "ZBAA",
     "LXGB",
     "CYQU",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "CYDF",
     "LHBP",
     "VQPR",
+    "EGPC",
+    "KJFK",
+    "MGGT",
     "EGPC"
   ]
 };
