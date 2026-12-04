@@ -3,49 +3,49 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-03",
-  "generated": "2026-12-02T17:05:32.859Z",
-  "icao": "KJFK",
+  "date": "2026-12-04",
+  "generated": "2026-12-04T10:51:08.256Z",
+  "icao": "LGTS",
   "picks": [
     {
-      "icao": "KJFK",
+      "icao": "LGTS",
       "role": "hub",
-      "name": "John F. Kennedy International Airport",
-      "city": "New York",
-      "country": "US",
-      "elev": 4,
-      "rwy": 4423,
-      "score": 117,
+      "name": "Thessaloniki Macedonia International Airport",
+      "city": "Thessaloniki",
+      "country": "GR",
+      "elev": 7,
+      "rwy": 3440,
+      "score": 114.2,
       "weather": {
         "text": "晴",
-        "temp": 8,
-        "cloud": 3,
-        "vis": 35000,
-        "wind": 2,
+        "temp": 10,
+        "cloud": 1,
+        "vis": 40020,
+        "wind": 7,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-03/KJFK.jpg"
+      "photo": "images/picks/2026-12-04/LGTS.jpg"
     },
     {
-      "icao": "MGGT",
+      "icao": "KSBA",
       "role": "challenge",
-      "name": "La Aurora International Airport",
-      "city": "Guatemala City",
-      "country": "GT",
-      "elev": 1509,
-      "rwy": 2987,
-      "score": 116.1,
+      "name": "Santa Barbara Municipal Airport",
+      "city": "Santa Barbara",
+      "country": "US",
+      "elev": 4,
+      "rwy": 1840,
+      "score": 102.3,
       "weather": {
         "text": "晴",
-        "temp": 22,
-        "cloud": 18,
-        "vis": 51380,
-        "wind": 17,
-        "isDay": true,
+        "temp": 11,
+        "cloud": 0,
+        "vis": 34400,
+        "wind": 10,
+        "isDay": false,
         "code": 0
       },
-      "photo": "images/picks/2026-12-03/MGGT.jpg"
+      "photo": "images/picks/2026-12-04/KSBA.jpg"
     },
     {
       "icao": "EGPC",
@@ -55,23 +55,20 @@ const TODAY_AUTO = {
       "country": "GB",
       "elev": 38,
       "rwy": 1831,
-      "score": 32.3,
+      "score": 44.9,
       "weather": {
         "text": "晴",
         "temp": 5,
         "cloud": 0,
-        "vis": 34180,
-        "wind": 15,
-        "isDay": false,
+        "vis": 31880,
+        "wind": 17,
+        "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-03/EGPC.jpg"
+      "photo": "images/picks/2026-12-04/EGPC.jpg"
     }
   ],
   "history": [
-    "ZBAA",
-    "LXGB",
-    "CYQU",
     "VNKT",
     "KEYW",
     "LGSK",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "EGPC",
     "KJFK",
     "MGGT",
+    "EGPC",
+    "LGTS",
+    "KSBA",
     "EGPC"
   ]
 };
