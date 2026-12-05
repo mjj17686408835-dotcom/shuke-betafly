@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-04",
-  "generated": "2026-12-04T10:51:08.256Z",
-  "icao": "LGTS",
+  "date": "2026-12-05",
+  "generated": "2026-12-05T03:11:49.207Z",
+  "icao": "UIII",
   "picks": [
     {
-      "icao": "LGTS",
+      "icao": "UIII",
       "role": "hub",
-      "name": "Thessaloniki Macedonia International Airport",
-      "city": "Thessaloniki",
-      "country": "GR",
-      "elev": 7,
-      "rwy": 3440,
-      "score": 114.2,
+      "name": "Irkutsk International Airport",
+      "city": "Irkutsk",
+      "country": "RU",
+      "elev": 511,
+      "rwy": 3565,
+      "score": 119.6,
       "weather": {
         "text": "晴",
-        "temp": 10,
-        "cloud": 1,
-        "vis": 40020,
-        "wind": 7,
+        "temp": -23,
+        "cloud": 16,
+        "vis": 67360,
+        "wind": 1,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-04/LGTS.jpg"
+      "photo": "images/picks/2026-12-05/UIII.jpg"
     },
     {
-      "icao": "KSBA",
+      "icao": "CYGR",
       "role": "challenge",
-      "name": "Santa Barbara Municipal Airport",
-      "city": "Santa Barbara",
-      "country": "US",
-      "elev": 4,
-      "rwy": 1840,
-      "score": 102.3,
+      "name": "Îles-de-la-Madeleine Airport",
+      "city": "Les Îles-de-la-Madeleine",
+      "country": "CA",
+      "elev": 11,
+      "rwy": 1372,
+      "score": 85.8,
       "weather": {
-        "text": "晴",
-        "temp": 11,
-        "cloud": 0,
-        "vis": 34400,
+        "text": "大部晴朗",
+        "temp": -1,
+        "cloud": 38,
+        "vis": 27000,
+        "wind": 29,
+        "isDay": false,
+        "code": 1
+      },
+      "photo": "images/picks/2026-12-05/CYGR.jpg"
+    },
+    {
+      "icao": "ESNS",
+      "role": "scenic",
+      "name": "Skellefteå Airport",
+      "city": "Skellefteå",
+      "country": "SE",
+      "elev": 48,
+      "rwy": 2520,
+      "score": 6.4,
+      "weather": {
+        "text": "多云",
+        "temp": 3,
+        "cloud": 51,
+        "vis": 75300,
         "wind": 10,
         "isDay": false,
-        "code": 0
+        "code": 2
       },
-      "photo": "images/picks/2026-12-04/KSBA.jpg"
-    },
-    {
-      "icao": "EGPC",
-      "role": "scenic",
-      "name": "Wick John O'Groats Airport",
-      "city": "Wick",
-      "country": "GB",
-      "elev": 38,
-      "rwy": 1831,
-      "score": 44.9,
-      "weather": {
-        "text": "晴",
-        "temp": 5,
-        "cloud": 0,
-        "vis": 31880,
-        "wind": 17,
-        "isDay": true,
-        "code": 0
-      },
-      "photo": "images/picks/2026-12-04/EGPC.jpg"
+      "photo": "images/picks/2026-12-05/ESNS.jpg"
     }
   ],
   "history": [
-    "VNKT",
-    "KEYW",
-    "LGSK",
     "OMDB",
     "KSNA",
     "CYFB",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "EGPC",
     "LGTS",
     "KSBA",
-    "EGPC"
+    "EGPC",
+    "UIII",
+    "CYGR",
+    "ESNS"
   ]
 };
