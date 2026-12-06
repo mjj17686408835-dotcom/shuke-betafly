@@ -1,5 +1,5 @@
 /* 由 scripts/fetch-scenery.mjs 自动生成，请勿手改。
-   抓取时间：2026-12-05T03:18:25.528Z
+   抓取时间：2026-12-06T02:57:22.517Z
    条目数：87 */
 const SCENERY_AUTO = [
   {
