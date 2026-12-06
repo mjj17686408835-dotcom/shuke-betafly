@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-05",
-  "generated": "2026-12-05T03:11:49.207Z",
-  "icao": "UIII",
+  "date": "2026-12-06",
+  "generated": "2026-12-06T02:51:19.739Z",
+  "icao": "ZSSS",
   "picks": [
     {
-      "icao": "UIII",
+      "icao": "ZSSS",
       "role": "hub",
-      "name": "Irkutsk International Airport",
-      "city": "Irkutsk",
-      "country": "RU",
-      "elev": 511,
-      "rwy": 3565,
-      "score": 119.6,
+      "name": "Shanghai Hongqiao International Airport",
+      "city": "Shanghai (Minhang)",
+      "country": "CN",
+      "elev": 3,
+      "rwy": 3400,
+      "score": 122.7,
       "weather": {
         "text": "晴",
-        "temp": -23,
-        "cloud": 16,
-        "vis": 67360,
-        "wind": 1,
+        "temp": 27,
+        "cloud": 10,
+        "vis": 20620,
+        "wind": 3,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-05/UIII.jpg"
+      "photo": "images/airports/ZSSS.jpg"
     },
     {
-      "icao": "CYGR",
+      "icao": "KEYW",
       "role": "challenge",
-      "name": "Îles-de-la-Madeleine Airport",
-      "city": "Les Îles-de-la-Madeleine",
-      "country": "CA",
-      "elev": 11,
-      "rwy": 1372,
-      "score": 85.8,
+      "name": "Key West International Airport",
+      "city": "Key West",
+      "country": "US",
+      "elev": 1,
+      "rwy": 1547,
+      "score": 99.3,
       "weather": {
-        "text": "大部晴朗",
-        "temp": -1,
-        "cloud": 38,
-        "vis": 27000,
-        "wind": 29,
+        "text": "晴",
+        "temp": 26,
+        "cloud": 0,
+        "vis": 13600,
+        "wind": 17,
         "isDay": false,
-        "code": 1
+        "code": 0
       },
-      "photo": "images/picks/2026-12-05/CYGR.jpg"
+      "photo": "images/picks/2026-12-06/KEYW.jpg"
     },
     {
-      "icao": "ESNS",
+      "icao": "EGPC",
       "role": "scenic",
-      "name": "Skellefteå Airport",
-      "city": "Skellefteå",
-      "country": "SE",
-      "elev": 48,
-      "rwy": 2520,
-      "score": 6.4,
+      "name": "Wick John O'Groats Airport",
+      "city": "Wick",
+      "country": "GB",
+      "elev": 38,
+      "rwy": 1831,
+      "score": 27.8,
       "weather": {
-        "text": "多云",
-        "temp": 3,
-        "cloud": 51,
-        "vis": 75300,
-        "wind": 10,
+        "text": "晴",
+        "temp": 2,
+        "cloud": 10,
+        "vis": 30840,
+        "wind": 12,
         "isDay": false,
-        "code": 2
+        "code": 0
       },
-      "photo": "images/picks/2026-12-05/ESNS.jpg"
+      "photo": "images/picks/2026-12-06/EGPC.jpg"
     }
   ],
   "history": [
-    "OMDB",
-    "KSNA",
-    "CYFB",
     "OTHH",
     "ZPPP",
     "CYQT",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "EGPC",
     "UIII",
     "CYGR",
-    "ESNS"
+    "ESNS",
+    "ZSSS",
+    "KEYW",
+    "EGPC"
   ]
 };
