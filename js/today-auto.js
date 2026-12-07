@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-06",
-  "generated": "2026-12-06T02:51:19.739Z",
-  "icao": "ZSSS",
+  "date": "2026-12-07",
+  "generated": "2026-12-07T02:55:54.569Z",
+  "icao": "ZBAA",
   "picks": [
     {
-      "icao": "ZSSS",
+      "icao": "ZBAA",
       "role": "hub",
-      "name": "Shanghai Hongqiao International Airport",
-      "city": "Shanghai (Minhang)",
+      "name": "Beijing Capital International Airport",
+      "city": "Beijing",
       "country": "CN",
-      "elev": 3,
-      "rwy": 3400,
-      "score": 122.7,
+      "elev": 35,
+      "rwy": 3800,
+      "score": 131,
       "weather": {
         "text": "晴",
-        "temp": 27,
-        "cloud": 10,
-        "vis": 20620,
-        "wind": 3,
+        "temp": -2,
+        "cloud": 0,
+        "vis": 16040,
+        "wind": 8,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/airports/ZSSS.jpg"
+      "photo": "images/airports/ZBAA.jpg"
     },
     {
-      "icao": "KEYW",
+      "icao": "KSNA",
       "role": "challenge",
-      "name": "Key West International Airport",
-      "city": "Key West",
+      "name": "John Wayne Orange County International Airport",
+      "city": "Santa Ana",
       "country": "US",
-      "elev": 1,
-      "rwy": 1547,
-      "score": 99.3,
+      "elev": 17,
+      "rwy": 1737,
+      "score": 110.1,
       "weather": {
         "text": "晴",
-        "temp": 26,
+        "temp": 15,
         "cloud": 0,
-        "vis": 13600,
-        "wind": 17,
+        "vis": 45800,
+        "wind": 7,
         "isDay": false,
         "code": 0
       },
-      "photo": "images/picks/2026-12-06/KEYW.jpg"
+      "photo": "images/picks/2026-12-07/KSNA.jpg"
     },
     {
-      "icao": "EGPC",
+      "icao": "CYFB",
       "role": "scenic",
-      "name": "Wick John O'Groats Airport",
-      "city": "Wick",
-      "country": "GB",
-      "elev": 38,
-      "rwy": 1831,
-      "score": 27.8,
+      "name": "Iqaluit Airport",
+      "city": "Iqaluit",
+      "country": "CA",
+      "elev": 34,
+      "rwy": 2623,
+      "score": 66.9,
       "weather": {
-        "text": "晴",
-        "temp": 2,
-        "cloud": 10,
-        "vis": 30840,
-        "wind": 12,
+        "text": "多云",
+        "temp": -17,
+        "cloud": 72,
+        "vis": 51020,
+        "wind": 13,
         "isDay": false,
-        "code": 0
+        "code": 2
       },
-      "photo": "images/picks/2026-12-06/EGPC.jpg"
+      "photo": "images/picks/2026-12-07/CYFB.jpg"
     }
   ],
   "history": [
-    "OTHH",
-    "ZPPP",
-    "CYQT",
     "KDFW",
     "ZULS",
     "ESNS",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "ESNS",
     "ZSSS",
     "KEYW",
-    "EGPC"
+    "EGPC",
+    "ZBAA",
+    "KSNA",
+    "CYFB"
   ]
 };
