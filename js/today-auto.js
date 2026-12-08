@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-07",
-  "generated": "2026-12-07T02:55:54.569Z",
-  "icao": "ZBAA",
+  "date": "2026-12-08",
+  "generated": "2026-12-08T07:20:16.415Z",
+  "icao": "VNKT",
   "picks": [
     {
-      "icao": "ZBAA",
+      "icao": "VNKT",
       "role": "hub",
-      "name": "Beijing Capital International Airport",
-      "city": "Beijing",
-      "country": "CN",
-      "elev": 35,
-      "rwy": 3800,
-      "score": 131,
+      "name": "Tribhuvan International Airport",
+      "city": "Kathmandu",
+      "country": "NP",
+      "elev": 1338,
+      "rwy": 3350,
+      "score": 118.4,
       "weather": {
         "text": "晴",
-        "temp": -2,
-        "cloud": 0,
-        "vis": 16040,
+        "temp": 18,
+        "cloud": 2,
+        "vis": 7220,
         "wind": 8,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/airports/ZBAA.jpg"
+      "photo": "images/airports/VNKT.jpg"
     },
     {
-      "icao": "KSNA",
+      "icao": "ZPPP",
       "role": "challenge",
-      "name": "John Wayne Orange County International Airport",
-      "city": "Santa Ana",
-      "country": "US",
-      "elev": 17,
-      "rwy": 1737,
-      "score": 110.1,
+      "name": "Kunming Changshui International Airport",
+      "city": "Kunming",
+      "country": "CN",
+      "elev": 2104,
+      "rwy": 4500,
+      "score": 143,
       "weather": {
         "text": "晴",
-        "temp": 15,
+        "temp": 18,
         "cloud": 0,
-        "vis": 45800,
-        "wind": 7,
-        "isDay": false,
+        "vis": 23140,
+        "wind": 23,
+        "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-07/KSNA.jpg"
+      "photo": "images/airports/ZPPP.jpg"
     },
     {
-      "icao": "CYFB",
+      "icao": "PAJN",
       "role": "scenic",
-      "name": "Iqaluit Airport",
-      "city": "Iqaluit",
-      "country": "CA",
-      "elev": 34,
-      "rwy": 2623,
-      "score": 66.9,
+      "name": "Juneau International Airport",
+      "city": "Juneau",
+      "country": "US",
+      "elev": 6,
+      "rwy": 2700,
+      "score": -90.7,
       "weather": {
-        "text": "多云",
-        "temp": -17,
-        "cloud": 72,
-        "vis": 51020,
-        "wind": 13,
+        "text": "有雾",
+        "temp": 3,
+        "cloud": 100,
+        "vis": 180,
+        "wind": 9,
         "isDay": false,
-        "code": 2
+        "code": 45
       },
-      "photo": "images/picks/2026-12-07/CYFB.jpg"
+      "photo": "images/airports/PAJN.jpg"
     }
   ],
   "history": [
-    "KDFW",
-    "ZULS",
-    "ESNS",
     "RPVM",
     "NZQN",
     "CYXY",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "EGPC",
     "ZBAA",
     "KSNA",
-    "CYFB"
+    "CYFB",
+    "VNKT",
+    "ZPPP",
+    "PAJN"
   ]
 };
