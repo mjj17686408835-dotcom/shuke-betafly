@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-08",
-  "generated": "2026-12-08T07:20:16.415Z",
-  "icao": "VNKT",
+  "date": "2026-12-09",
+  "generated": "2026-12-09T06:15:46.580Z",
+  "icao": "VYMD",
   "picks": [
     {
-      "icao": "VNKT",
+      "icao": "VYMD",
       "role": "hub",
-      "name": "Tribhuvan International Airport",
-      "city": "Kathmandu",
-      "country": "NP",
-      "elev": 1338,
-      "rwy": 3350,
-      "score": 118.4,
+      "name": "Mandalay International Airport",
+      "city": "Mandalay",
+      "country": "MM",
+      "elev": 91,
+      "rwy": 4268,
+      "score": 121.4,
       "weather": {
         "text": "晴",
-        "temp": 18,
-        "cloud": 2,
-        "vis": 7220,
-        "wind": 8,
-        "isDay": true,
-        "code": 0
-      },
-      "photo": "images/airports/VNKT.jpg"
-    },
-    {
-      "icao": "ZPPP",
-      "role": "challenge",
-      "name": "Kunming Changshui International Airport",
-      "city": "Kunming",
-      "country": "CN",
-      "elev": 2104,
-      "rwy": 4500,
-      "score": 143,
-      "weather": {
-        "text": "晴",
-        "temp": 18,
+        "temp": 27,
         "cloud": 0,
-        "vis": 23140,
-        "wind": 23,
+        "vis": 23560,
+        "wind": 11,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/airports/ZPPP.jpg"
+      "photo": "images/picks/2026-12-09/VYMD.jpg"
     },
     {
-      "icao": "PAJN",
-      "role": "scenic",
-      "name": "Juneau International Airport",
-      "city": "Juneau",
+      "icao": "KASE",
+      "role": "challenge",
+      "name": "Aspen-Pitkin County Airport (Sardy Field)",
+      "city": "Aspen",
       "country": "US",
-      "elev": 6,
-      "rwy": 2700,
-      "score": -90.7,
+      "elev": 2384,
+      "rwy": 2440,
+      "score": 103.1,
       "weather": {
-        "text": "有雾",
-        "temp": 3,
-        "cloud": 100,
-        "vis": 180,
+        "text": "晴",
+        "temp": -10,
+        "cloud": 3,
+        "vis": 29000,
         "wind": 9,
         "isDay": false,
-        "code": 45
+        "code": 0
       },
-      "photo": "images/airports/PAJN.jpg"
+      "photo": "images/airports/KASE.jpg"
+    },
+    {
+      "icao": "LGSK",
+      "role": "scenic",
+      "name": "Skiathos Island National Airport",
+      "city": "Skiathos",
+      "country": "GR",
+      "elev": 16,
+      "rwy": 1628,
+      "score": 73.8,
+      "weather": {
+        "text": "大部晴朗",
+        "temp": 8,
+        "cloud": 38,
+        "vis": 2300,
+        "wind": 10,
+        "isDay": true,
+        "code": 1
+      },
+      "photo": "images/picks/2026-12-09/LGSK.jpg"
     }
   ],
   "history": [
-    "RPVM",
-    "NZQN",
-    "CYXY",
     "ZGGG",
     "CYVP",
     "PAJN",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "CYFB",
     "VNKT",
     "ZPPP",
-    "PAJN"
+    "PAJN",
+    "VYMD",
+    "KASE",
+    "LGSK"
   ]
 };
