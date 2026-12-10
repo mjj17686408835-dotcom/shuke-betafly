@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-09",
-  "generated": "2026-12-09T06:15:46.580Z",
-  "icao": "VYMD",
+  "date": "2026-12-10",
+  "generated": "2026-12-10T10:02:32.712Z",
+  "icao": "LEIB",
   "picks": [
     {
-      "icao": "VYMD",
+      "icao": "LEIB",
       "role": "hub",
-      "name": "Mandalay International Airport",
-      "city": "Mandalay",
-      "country": "MM",
-      "elev": 91,
-      "rwy": 4268,
-      "score": 121.4,
+      "name": "Ibiza Airport",
+      "city": "Ibiza (Eivissa)",
+      "country": "ES",
+      "elev": 7,
+      "rwy": 2800,
+      "score": 110.9,
       "weather": {
         "text": "晴",
-        "temp": 27,
-        "cloud": 0,
-        "vis": 23560,
-        "wind": 11,
+        "temp": 15,
+        "cloud": 3,
+        "vis": 46480,
+        "wind": 6,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-09/VYMD.jpg"
+      "photo": "images/picks/2026-12-10/LEIB.jpg"
     },
     {
-      "icao": "KASE",
+      "icao": "LXGB",
       "role": "challenge",
-      "name": "Aspen-Pitkin County Airport (Sardy Field)",
-      "city": "Aspen",
-      "country": "US",
-      "elev": 2384,
-      "rwy": 2440,
-      "score": 103.1,
-      "weather": {
-        "text": "晴",
-        "temp": -10,
-        "cloud": 3,
-        "vis": 29000,
-        "wind": 9,
-        "isDay": false,
-        "code": 0
-      },
-      "photo": "images/airports/KASE.jpg"
-    },
-    {
-      "icao": "LGSK",
-      "role": "scenic",
-      "name": "Skiathos Island National Airport",
-      "city": "Skiathos",
-      "country": "GR",
-      "elev": 16,
-      "rwy": 1628,
-      "score": 73.8,
+      "name": "Gibraltar Airport",
+      "city": "Gibraltar",
+      "country": "GI",
+      "elev": 4,
+      "rwy": 1829,
+      "score": 96.2,
       "weather": {
         "text": "大部晴朗",
-        "temp": 8,
-        "cloud": 38,
-        "vis": 2300,
-        "wind": 10,
+        "temp": 14,
+        "cloud": 39,
+        "vis": 7280,
+        "wind": 6,
         "isDay": true,
         "code": 1
       },
-      "photo": "images/picks/2026-12-09/LGSK.jpg"
+      "photo": "images/airports/LXGB.jpg"
+    },
+    {
+      "icao": "CYXY",
+      "role": "scenic",
+      "name": "Whitehorse / Erik Nielsen International Airport",
+      "city": "Whitehorse",
+      "country": "CA",
+      "elev": 706,
+      "rwy": 2895,
+      "score": 8.9,
+      "weather": {
+        "text": "小雪",
+        "temp": -8,
+        "cloud": 100,
+        "vis": 12400,
+        "wind": 5,
+        "isDay": false,
+        "code": 71
+      },
+      "photo": "images/picks/2026-12-10/CYXY.jpg"
     }
   ],
   "history": [
-    "ZGGG",
-    "CYVP",
-    "PAJN",
     "VHHH",
     "ZULS",
     "CYDF",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "PAJN",
     "VYMD",
     "KASE",
-    "LGSK"
+    "LGSK",
+    "LEIB",
+    "LXGB",
+    "CYXY"
   ]
 };
