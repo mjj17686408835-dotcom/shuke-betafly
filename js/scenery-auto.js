@@ -1,7 +1,151 @@
 /* 由 scripts/fetch-scenery.mjs 自动生成，请勿手改。
-   抓取时间：2026-12-10T10:08:30.836Z
+   抓取时间：2026-12-11T11:22:48.689Z
    条目数：87 */
 const SCENERY_AUTO = [
+  {
+    "airport": "SKRG",
+    "title": "V Pilot Designs – SKRG Jose Maria Cordova International Airport",
+    "author": "V Pilot Designs",
+    "version": "v1.4.2",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2024/07/5c29733eff4ad8ecfeb77f8a5d0790d36bba7cd7-1280x720.jpg",
+    "url": "https://sceneryaddons.org/v-pilot-designs-skrg-jose-maria-cordova-international-airport/"
+  },
+  {
+    "airport": "VIDP",
+    "title": "DhruvSim – VIDP Indira Gandhi / Delhi International Airport",
+    "author": "DhruvSim",
+    "version": "v1.2.6",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/08/5b03f33903644f5d723c49b72f3d9c94f9e33723.jpg",
+    "url": "https://sceneryaddons.org/dhruvsim-vidp-indira-gandhi-delhi-international-airport/"
+  },
+  {
+    "airport": "EGNS",
+    "title": "UK2000 Scenery – EGNS Isle of Man Airport",
+    "author": "UK2000 Scenery",
+    "version": "v1.4.3",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2024/07/1b3f52dc8e42ff37102860deb8678d926a3b48a0-1280x720.jpg",
+    "url": "https://sceneryaddons.org/uk2000-scenery-egns-isle-of-man-airport/"
+  },
+  {
+    "airport": "EGLA",
+    "title": "Burning Blue Design – EGLA Bodmin Airport",
+    "author": "Burning Blue Design",
+    "version": "v1.6.5",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2024/07/023179f74e7099db65a9a08dc288871d2e523fcb.jpg",
+    "url": "https://sceneryaddons.org/burning-blue-design-egla-bodmin-airport-msfs-2024/"
+  },
+  {
+    "airport": "KIAH",
+    "title": "FSDreamTeam – KIAH Houston / George Bush Intercontinental Airport",
+    "author": "FSDreamTeam",
+    "version": "v1.0.8",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2024/07/af2d915f12c0f8b03a3e896cdf8f2e31690960d9.jpg",
+    "url": "https://sceneryaddons.org/fsdreamteam-kiah-houston-george-bush-intercontinental-airport/"
+  },
+  {
+    "airport": "LBSF",
+    "title": "Fly 2 High – LBSF Sofia Airport 2.0",
+    "author": "Fly 2 High",
+    "version": "v1.5.0",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2024/07/162815a2a69e0c7f26bf93e34edd24c6a9f7f2d7.jpg",
+    "url": "https://sceneryaddons.org/fly-2-high-lbsf-sofia-airport-2-0/"
+  },
+  {
+    "airport": "KORD",
+    "title": "iniBuilds – KORD O&#8217;Hare International Airport",
+    "author": "iniBuilds",
+    "version": "v1.0.4",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/07/f3837eb74561ecc1554565d5525977ee31290211.jpg",
+    "url": "https://sceneryaddons.org/inibuilds-kord-o-hare-international-airport-msfs-2024/"
+  },
+  {
+    "airport": "EGKK",
+    "title": "iniBuilds – EGKK London Gatwick Airport",
+    "author": "iniBuilds",
+    "version": "v1.2.1",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/05/d1c68f4f37a055a267b9c7c83c286b3bbdf65c79.jpg",
+    "url": "https://sceneryaddons.org/inibuilds-egkk-london-gatwick-airport-msfs-2024/"
+  },
+  {
+    "airport": "KLAS",
+    "title": "Glideslope Pro – Las Vegas City & KLAS McCarran / Harry Reid International Airport",
+    "author": "Glideslope Pro",
+    "version": "v1.5.7",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/11/4ef7557f7cf022425f823759db51c6a5927cfe2d.jpg",
+    "url": "https://sceneryaddons.org/glideslope-pro-las-vegas-city-klas-mccarran-harry-reid-international-airport-msfs-2024/"
+  },
+  {
+    "airport": "CYUL",
+    "title": "Glideslope Pro – CYUL Montreal–Trudeau International Airport",
+    "author": "Glideslope Pro",
+    "version": "v1.4.5",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/07/5be65ab3556cf05e8f235da41f06fb4185d958ec.jpg",
+    "url": "https://sceneryaddons.org/glideslope-pro-cyul-montreal-trudeau-international-airport/"
+  },
+  {
+    "airport": "KSBA",
+    "title": "Gaya Simulations – KSBA Santa Barbara Municipal Airport",
+    "author": "Gaya Simulations",
+    "version": "v1.0.1",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/11/6cec5e696b49afbd0289fa6115acf09d30ebe527.jpg",
+    "url": "https://sceneryaddons.org/gaya-simulations-ksba-santa-barbara-municipal-airport-msfs-2024/"
+  },
+  {
+    "airport": "KATL",
+    "title": "Orbx – KATL Hartsfield–Jackson Atlanta International Airport",
+    "author": "Orbx",
+    "version": "v1.5.0",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/06/16221ecea74dba8795f202ef1e0961a7483d5356.jpg",
+    "url": "https://sceneryaddons.org/orbx-katl-hartsfield-jackson-atlanta-international-airport-msfs-2024/"
+  },
+  {
+    "airport": "LDPL",
+    "title": "Davor Puljevic – LDPL Pula Airport",
+    "author": "Davor Puljevic",
+    "version": "v3.0.0",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/12/27d7b56346159b2801e9c8321aaa140d340c801f.jpg",
+    "url": "https://sceneryaddons.org/davor-puljevic-ldpl-pula-airport-msfs-2024/"
+  },
+  {
+    "airport": "SUMU",
+    "title": "3Tipos Studios – SUMU Carrasco / Montevideo International Airport",
+    "author": "3Tipos Studios",
+    "version": "v1.2.0",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/12/cbe2050895ae107d2c410e9244fb5d7c6a58f75a.jpg",
+    "url": "https://sceneryaddons.org/3tipos-studios-sumu-carrasco-montevideo-international-airport/"
+  },
+  {
+    "airport": "",
+    "title": "Orbx – O16 Garberville Airport",
+    "author": "Orbx",
+    "version": "v1.0.0",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/12/4a447dc6fa052ce5b27a6f8141b0fab164b77d37.jpg",
+    "url": "https://sceneryaddons.org/orbx-o16-garberville-airport-msfs-2024/"
+  },
+  {
+    "airport": "VDTI",
+    "title": "CloudSurf Asia Simulations – VDTI Techo International Airport",
+    "author": "CloudSurf Asia Simulations",
+    "version": "v1.0.0",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/12/1926fe167e22bcbbdd64e554a1b275c71a7f8e20.jpg",
+    "url": "https://sceneryaddons.org/cloudsurf-asia-simulations-vdti-techo-international-airport-msfs-2024/"
+  },
   {
     "airport": "KMIA",
     "title": "Glideslope Pro – KMIA Miami International Airport",
@@ -10,15 +154,6 @@ const SCENERY_AUTO = [
     "date": "2026-11-28",
     "thumb": "https://sceneryaddons.org/wp-content/uploads/2024/07/12e0239c28a9bc3faabaf779d67387d43997500d.jpg",
     "url": "https://sceneryaddons.org/glideslope-pro-kmia-miami-international-airport-msfs-2024/"
-  },
-  {
-    "airport": "KLAS",
-    "title": "Glideslope Pro – Las Vegas City & KLAS McCarran / Harry Reid International Airport",
-    "author": "Glideslope Pro",
-    "version": "v1.5.6",
-    "date": "2026-11-28",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/11/4ef7557f7cf022425f823759db51c6a5927cfe2d.jpg",
-    "url": "https://sceneryaddons.org/glideslope-pro-las-vegas-city-klas-mccarran-harry-reid-international-airport-msfs-2024/"
   },
   {
     "airport": "VYMD",
@@ -525,15 +660,6 @@ const SCENERY_AUTO = [
     "url": "https://sceneryaddons.org/inibuilds-kpsp-palm-springs-international-airport-msfs-2024/"
   },
   {
-    "airport": "KORD",
-    "title": "iniBuilds – KORD O&#8217;Hare International Airport",
-    "author": "iniBuilds",
-    "version": "v1.0.3",
-    "date": "2026-11-12",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/07/f3837eb74561ecc1554565d5525977ee31290211.jpg",
-    "url": "https://sceneryaddons.org/inibuilds-kord-o-hare-international-airport-msfs-2024/"
-  },
-  {
     "airport": "KJFK",
     "title": "iniBuilds – KJFK New York John F. Kennedy International Airport v1.1.1 (Updated)",
     "author": "iniBuilds",
@@ -577,123 +703,6 @@ const SCENERY_AUTO = [
     "date": "2026-11-05",
     "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/11/6ddc7cc67c25a2658b5f362db14ddde6a88d8b4b.jpg",
     "url": "https://sceneryaddons.org/inibuilds-kmsy-louis-armstrong-new-orleans-international-airport-msfs-2024/"
-  },
-  {
-    "airport": "CYQM",
-    "title": "Simaddons – CYQM Greater Moncton Romeo LeBlanc International Airport v1.0.1 (Updated)",
-    "author": "Simaddons",
-    "version": "v1.0.1",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/03/558ea82042a8c11e662dcd91784d28ec09459598.jpg",
-    "url": "https://sceneryaddons.org/simaddons-cyqm-greater-moncton-romeo-leblanc-international-airport-msfs-2024/"
-  },
-  {
-    "airport": "CYPR",
-    "title": "Simaddons – CYPR Prince Rupert Airport v1.0.1 (Updated)",
-    "author": "Simaddons",
-    "version": "v1.0.1",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/01/d947ebbd54ab04028a5e6f56100e296367a0eb5f.jpg",
-    "url": "https://sceneryaddons.org/simaddons-cypr-prince-rupert-airport-msfs-2024/"
-  },
-  {
-    "airport": "CYKA",
-    "title": "Simaddons – CYKA Kamloops Airport v1.0.1 (Updated)",
-    "author": "Simaddons",
-    "version": "v1.0.1",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/01/6aa3897d5563d06034c696bad6762a2edce7b022.jpg",
-    "url": "https://sceneryaddons.org/simaddons-cyka-kamloops-airport-msfs-2024/"
-  },
-  {
-    "airport": "CYGR",
-    "title": "Simaddons – CYGR Iles–de–la–Madeleine Airport v1.0.1 (Updated)",
-    "author": "Simaddons",
-    "version": "v1.0.1",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/01/20ac168a41560aad88727a41d7cf5df49c9ee364.jpg",
-    "url": "https://sceneryaddons.org/simaddons-cygr-iles-de-la-madeleine-airport-msfs-2024/"
-  },
-  {
-    "airport": "CYGK",
-    "title": "Simaddons – CYGK Kingston Norman Rogers Airport & 1000 Islands Scenery v1.0.1 (Updated)",
-    "author": "Simaddons",
-    "version": "v1.0.1",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/01/06c0ef0bf05228e50d4844addad92e2be430150d.jpg",
-    "url": "https://sceneryaddons.org/simaddons-cygk-kingston-norman-rogers-airport-1000-islands-scenery-msfs-2024/"
-  },
-  {
-    "airport": "CYFC",
-    "title": "Simaddons – CYFC Fredericton International Airport & CYCX Gagetown Heliport v1.0.1 (Updated)",
-    "author": "Simaddons",
-    "version": "v1.0.1",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/01/af30a97587571a377794e519e33b586b934e5f91.jpg",
-    "url": "https://sceneryaddons.org/simaddons-cyfc-fredericton-international-airport-cycx-gagetown-heliport-msfs-2024/"
-  },
-  {
-    "airport": "CYFB",
-    "title": "Simaddons – CYFB Iqaluit Airport v1.0.1 (Updated)",
-    "author": "Simaddons",
-    "version": "v1.0.1",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/02/41cb7901be6c29b1570819f8cb23f7f94261f0a4.jpg",
-    "url": "https://sceneryaddons.org/simaddons-cyfb-iqaluit-airport-msfs-2024/"
-  },
-  {
-    "airport": "CYEG",
-    "title": "Simaddons – CYEG Edmonton International Airport v1.0.1 (Update 2)",
-    "author": "Simaddons",
-    "version": "v1.0.1",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/03/d4dc059b17ad7735127e2d9b560ecaa1bb93ef0e.jpg",
-    "url": "https://sceneryaddons.org/simaddons-cyeg-edmonton-international-airport-msfs-2024/"
-  },
-  {
-    "airport": "CYDF",
-    "title": "Simaddons – CYDF Deer Lake Regional Airport v1.0.1 (Updated)",
-    "author": "Simaddons",
-    "version": "v1.0.1",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2024/07/80b8c470bbe86a6fe4542cbbcf14e8cf7a5fd64b.jpg",
-    "url": "https://sceneryaddons.org/simaddons-cydf-deer-lake-regional-airport-msfs-2024/"
-  },
-  {
-    "airport": "",
-    "title": "Simaddons – Common Library v1.0.1 (Update 2)",
-    "author": "Simaddons",
-    "version": "v1.0.1",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2024/07/38af3137e970ad15912137a57d208c8f13c6f725.jpg",
-    "url": "https://sceneryaddons.org/simaddons-common-library-msfs-2024/"
-  },
-  {
-    "airport": "MGGT",
-    "title": "Sierrasim Simulation – MGGT La Aurora International Airport",
-    "author": "Sierrasim Simulation",
-    "version": "v2.2.2",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/08/617e8bbfe1740cc680bfa4d0bed99a627aee8ead.jpg",
-    "url": "https://sceneryaddons.org/sierrasim-simulation-mggt-la-aurora-international-airport-msfs-2024/"
-  },
-  {
-    "airport": "TJSJ",
-    "title": "Photorico Scenery – TJSJ Luis Munoz Marin International Airport",
-    "author": "Photorico Scenery",
-    "version": "v3.1.0",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/03/d087e2408bd0b9968cc587f3dffa609172853094.jpg",
-    "url": "https://sceneryaddons.org/photorico-scenery-tjsj-luis-munoz-marin-international-airport-msfs-2024/"
-  },
-  {
-    "airport": "LGSK",
-    "title": "M&#8217;M SIMULATIONS – LGSK Skiathos International Airport",
-    "author": "M&#8217;M SIMULATIONS",
-    "version": "v1.1.2",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/10/7ef1ced64fb5e40c78cbc1027183b06324984976.jpg",
-    "url": "https://sceneryaddons.org/m-m-simulations-lgsk-skiathos-international-airport-msfs-2024/"
   },
   {
     "airport": "RPVM",
@@ -775,14 +784,5 @@ const SCENERY_AUTO = [
     "date": "2026-11-04",
     "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/11/af9669616f6c8cd891ad90e208af2406c713a290.jpg",
     "url": "https://sceneryaddons.org/aerosoft-antarctica-vol-1-british-rothera-and-beyond-msfs-2024/"
-  },
-  {
-    "airport": "KSBA",
-    "title": "Gaya Simulations – KSBA Santa Barbara Municipal Airport",
-    "author": "Gaya Simulations",
-    "version": "v1.0.0",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/11/6cec5e696b49afbd0289fa6115acf09d30ebe527.jpg",
-    "url": "https://sceneryaddons.org/gaya-simulations-ksba-santa-barbara-municipal-airport-msfs-2024/"
   }
 ];
