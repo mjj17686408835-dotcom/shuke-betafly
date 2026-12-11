@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-10",
-  "generated": "2026-12-10T10:02:32.712Z",
-  "icao": "LEIB",
+  "date": "2026-12-11",
+  "generated": "2026-12-11T11:14:06.382Z",
+  "icao": "EGLL",
   "picks": [
     {
-      "icao": "LEIB",
+      "icao": "EGLL",
       "role": "hub",
-      "name": "Ibiza Airport",
-      "city": "Ibiza (Eivissa)",
-      "country": "ES",
-      "elev": 7,
-      "rwy": 2800,
-      "score": 110.9,
+      "name": "London Heathrow Airport",
+      "city": "London",
+      "country": "GB",
+      "elev": 25,
+      "rwy": 3901,
+      "score": 113,
       "weather": {
         "text": "晴",
-        "temp": 15,
-        "cloud": 3,
-        "vis": 46480,
-        "wind": 6,
+        "temp": 6,
+        "cloud": 0,
+        "vis": 18820,
+        "wind": 11,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-10/LEIB.jpg"
+      "photo": "images/picks/2026-12-11/EGLL.jpg"
     },
     {
-      "icao": "LXGB",
+      "icao": "EIWF",
       "role": "challenge",
-      "name": "Gibraltar Airport",
-      "city": "Gibraltar",
-      "country": "GI",
-      "elev": 4,
-      "rwy": 1829,
-      "score": 96.2,
+      "name": "Waterford Airport",
+      "city": "Waterford",
+      "country": "IE",
+      "elev": 36,
+      "rwy": 1433,
+      "score": 70.5,
+      "weather": {
+        "text": "阴",
+        "temp": 9,
+        "cloud": 100,
+        "vis": 27640,
+        "wind": 5,
+        "isDay": true,
+        "code": 3
+      },
+      "photo": "images/picks/2026-12-11/EIWF.jpg"
+    },
+    {
+      "icao": "LGSK",
+      "role": "scenic",
+      "name": "Skiathos Island National Airport",
+      "city": "Skiathos",
+      "country": "GR",
+      "elev": 16,
+      "rwy": 1628,
+      "score": 8.8,
       "weather": {
         "text": "大部晴朗",
-        "temp": 14,
-        "cloud": 39,
-        "vis": 7280,
-        "wind": 6,
+        "temp": 13,
+        "cloud": 27,
+        "vis": 1820,
+        "wind": 7,
         "isDay": true,
         "code": 1
       },
-      "photo": "images/airports/LXGB.jpg"
-    },
-    {
-      "icao": "CYXY",
-      "role": "scenic",
-      "name": "Whitehorse / Erik Nielsen International Airport",
-      "city": "Whitehorse",
-      "country": "CA",
-      "elev": 706,
-      "rwy": 2895,
-      "score": 8.9,
-      "weather": {
-        "text": "小雪",
-        "temp": -8,
-        "cloud": 100,
-        "vis": 12400,
-        "wind": 5,
-        "isDay": false,
-        "code": 71
-      },
-      "photo": "images/picks/2026-12-10/CYXY.jpg"
+      "photo": "images/picks/2026-12-11/LGSK.jpg"
     }
   ],
   "history": [
-    "VHHH",
-    "ZULS",
-    "CYDF",
     "LHBP",
     "VQPR",
     "EGPC",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "LGSK",
     "LEIB",
     "LXGB",
-    "CYXY"
+    "CYXY",
+    "EGLL",
+    "EIWF",
+    "LGSK"
   ]
 };
