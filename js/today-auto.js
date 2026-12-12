@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-11",
-  "generated": "2026-12-11T11:14:06.382Z",
-  "icao": "EGLL",
+  "date": "2026-12-12",
+  "generated": "2026-12-12T11:34:34.480Z",
+  "icao": "VIDP",
   "picks": [
     {
-      "icao": "EGLL",
+      "icao": "VIDP",
       "role": "hub",
-      "name": "London Heathrow Airport",
-      "city": "London",
-      "country": "GB",
-      "elev": 25,
-      "rwy": 3901,
-      "score": 113,
+      "name": "Indira Gandhi International Airport",
+      "city": "New Delhi",
+      "country": "IN",
+      "elev": 237,
+      "rwy": 4430,
+      "score": 117.8,
       "weather": {
         "text": "晴",
-        "temp": 6,
+        "temp": 19,
         "cloud": 0,
-        "vis": 18820,
-        "wind": 11,
+        "vis": 7160,
+        "wind": 7,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-11/EGLL.jpg"
+      "photo": "images/picks/2026-12-12/VIDP.jpg"
     },
     {
-      "icao": "EIWF",
+      "icao": "ZULS",
       "role": "challenge",
-      "name": "Waterford Airport",
-      "city": "Waterford",
-      "country": "IE",
-      "elev": 36,
-      "rwy": 1433,
-      "score": 70.5,
+      "name": "Lhasa Gonggar International Airport",
+      "city": "Shannan (Gonggar)",
+      "country": "CN",
+      "elev": 3570,
+      "rwy": 4000,
+      "score": 109.4,
       "weather": {
         "text": "阴",
-        "temp": 9,
-        "cloud": 100,
-        "vis": 27640,
-        "wind": 5,
-        "isDay": true,
+        "temp": 6,
+        "cloud": 82,
+        "vis": 49000,
+        "wind": 6,
+        "isDay": false,
         "code": 3
       },
-      "photo": "images/picks/2026-12-11/EIWF.jpg"
+      "photo": "images/airports/ZULS.jpg"
     },
     {
-      "icao": "LGSK",
+      "icao": "EGPC",
       "role": "scenic",
-      "name": "Skiathos Island National Airport",
-      "city": "Skiathos",
-      "country": "GR",
-      "elev": 16,
-      "rwy": 1628,
-      "score": 8.8,
+      "name": "Wick John O'Groats Airport",
+      "city": "Wick",
+      "country": "GB",
+      "elev": 38,
+      "rwy": 1831,
+      "score": -42.6,
       "weather": {
-        "text": "大部晴朗",
-        "temp": 13,
-        "cloud": 27,
-        "vis": 1820,
-        "wind": 7,
+        "text": "小雨",
+        "temp": 4,
+        "cloud": 100,
+        "vis": 13720,
+        "wind": 23,
         "isDay": true,
-        "code": 1
+        "code": 61
       },
-      "photo": "images/picks/2026-12-11/LGSK.jpg"
+      "photo": "images/picks/2026-12-12/EGPC.jpg"
     }
   ],
   "history": [
-    "LHBP",
-    "VQPR",
-    "EGPC",
     "KJFK",
     "MGGT",
     "EGPC",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "CYXY",
     "EGLL",
     "EIWF",
-    "LGSK"
+    "LGSK",
+    "VIDP",
+    "ZULS",
+    "EGPC"
   ]
 };
