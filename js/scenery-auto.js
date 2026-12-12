@@ -1,6 +1,6 @@
 /* 由 scripts/fetch-scenery.mjs 自动生成，请勿手改。
-   抓取时间：2026-12-11T11:22:48.689Z
-   条目数：87 */
+   抓取时间：2026-12-12T11:41:21.965Z
+   条目数：88 */
 const SCENERY_AUTO = [
   {
     "airport": "SKRG",
@@ -55,6 +55,15 @@ const SCENERY_AUTO = [
     "date": "2026-12-10",
     "thumb": "https://sceneryaddons.org/wp-content/uploads/2024/07/162815a2a69e0c7f26bf93e34edd24c6a9f7f2d7.jpg",
     "url": "https://sceneryaddons.org/fly-2-high-lbsf-sofia-airport-2-0/"
+  },
+  {
+    "airport": "VTSS",
+    "title": "SiamFlight – VTSS Hat Yai International Airport",
+    "author": "SiamFlight",
+    "version": "v1.1.0",
+    "date": "2026-12-10",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2024/07/f7797d3fa2a555b2ca1b9a27a39848bba7481a5d.jpg",
+    "url": "https://sceneryaddons.org/siamflight-vtss-hat-yai-international-airport/"
   },
   {
     "airport": "KORD",
