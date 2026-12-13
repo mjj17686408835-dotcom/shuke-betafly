@@ -3,49 +3,49 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-12",
-  "generated": "2026-12-12T11:34:34.480Z",
-  "icao": "VIDP",
+  "date": "2026-12-13",
+  "generated": "2026-12-13T09:20:38.652Z",
+  "icao": "VHHH",
   "picks": [
     {
-      "icao": "VIDP",
+      "icao": "VHHH",
       "role": "hub",
-      "name": "Indira Gandhi International Airport",
-      "city": "New Delhi",
-      "country": "IN",
-      "elev": 237,
-      "rwy": 4430,
-      "score": 117.8,
+      "name": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "HK",
+      "elev": 9,
+      "rwy": 3800,
+      "score": 128.1,
       "weather": {
         "text": "晴",
-        "temp": 19,
-        "cloud": 0,
-        "vis": 7160,
-        "wind": 7,
+        "temp": 23,
+        "cloud": 1,
+        "vis": 15060,
+        "wind": 9,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-12/VIDP.jpg"
+      "photo": "images/picks/2026-12-13/VHHH.jpg"
     },
     {
-      "icao": "ZULS",
+      "icao": "VQPR",
       "role": "challenge",
-      "name": "Lhasa Gonggar International Airport",
-      "city": "Shannan (Gonggar)",
-      "country": "CN",
-      "elev": 3570,
-      "rwy": 4000,
-      "score": 109.4,
+      "name": "Paro International Airport",
+      "city": "Paro",
+      "country": "BT",
+      "elev": 2245,
+      "rwy": 2265,
+      "score": 90.1,
       "weather": {
-        "text": "阴",
-        "temp": 6,
-        "cloud": 82,
-        "vis": 49000,
-        "wind": 6,
-        "isDay": false,
-        "code": 3
+        "text": "毛毛雨",
+        "temp": 12,
+        "cloud": 35,
+        "vis": 18200,
+        "wind": 10,
+        "isDay": true,
+        "code": 51
       },
-      "photo": "images/airports/ZULS.jpg"
+      "photo": "images/airports/VQPR.jpg"
     },
     {
       "icao": "EGPC",
@@ -55,23 +55,20 @@ const TODAY_AUTO = {
       "country": "GB",
       "elev": 38,
       "rwy": 1831,
-      "score": -42.6,
+      "score": -5.5,
       "weather": {
-        "text": "小雨",
-        "temp": 4,
+        "text": "阴",
+        "temp": 7,
         "cloud": 100,
-        "vis": 13720,
-        "wind": 23,
+        "vis": 29080,
+        "wind": 16,
         "isDay": true,
-        "code": 61
+        "code": 3
       },
-      "photo": "images/picks/2026-12-12/EGPC.jpg"
+      "photo": "images/picks/2026-12-13/EGPC.jpg"
     }
   ],
   "history": [
-    "KJFK",
-    "MGGT",
-    "EGPC",
     "LGTS",
     "KSBA",
     "EGPC",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "LGSK",
     "VIDP",
     "ZULS",
+    "EGPC",
+    "VHHH",
+    "VQPR",
     "EGPC"
   ]
 };
