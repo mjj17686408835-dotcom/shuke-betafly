@@ -1,7 +1,61 @@
 /* 由 scripts/fetch-scenery.mjs 自动生成，请勿手改。
-   抓取时间：2026-12-13T09:25:23.791Z
+   抓取时间：2026-12-14T09:49:40.099Z
    条目数：88 */
 const SCENERY_AUTO = [
+  {
+    "airport": "YSSY",
+    "title": "FlyTampa – YSSY Kingsford Smith International Airport",
+    "author": "FlyTampa",
+    "version": "v2.7.0",
+    "date": "2026-12-14",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/01/65a17cbd76111096284f886a8fbfc9015bf1a3bd.jpg",
+    "url": "https://sceneryaddons.org/flytampa-yssy-kingsford-smith-international-airport/"
+  },
+  {
+    "airport": "KATL",
+    "title": "Orbx – KATL Hartsfield–Jackson Atlanta International Airport",
+    "author": "Orbx",
+    "version": "v1.5.1",
+    "date": "2026-12-14",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/06/16221ecea74dba8795f202ef1e0961a7483d5356.jpg",
+    "url": "https://sceneryaddons.org/orbx-katl-hartsfield-jackson-atlanta-international-airport-msfs-2024/"
+  },
+  {
+    "airport": "EGLL",
+    "title": "iniBuilds – EGLL Heathrow Airport",
+    "author": "iniBuilds",
+    "version": "v1.1.3",
+    "date": "2026-12-14",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/03/73b60a4f6443af7d490732b04016b9c071e4e76d.jpg",
+    "url": "https://sceneryaddons.org/inibuilds-egll-heathrow-airport-msfs-2024/"
+  },
+  {
+    "airport": "LOWW",
+    "title": "Gaya Simulations – LOWW Vienna International Airport",
+    "author": "Gaya Simulations",
+    "version": "v1.0.1",
+    "date": "2026-12-14",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/11/2cb1f58962033deeb4ba0e07d4eac0e3f6a01f84.jpg",
+    "url": "https://sceneryaddons.org/gaya-simulations-loww-vienna-international-airport-msfs-2024/"
+  },
+  {
+    "airport": "OMDW",
+    "title": "iniBuilds – OMDW Al Maktoum International Airport",
+    "author": "iniBuilds",
+    "version": "v1.0.0",
+    "date": "2026-12-14",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/12/2c485eb7ee08b246918e78be1b3dfd469258f5cd.jpg",
+    "url": "https://sceneryaddons.org/inibuilds-omdw-al-maktoum-international-airport-msfs-2024/"
+  },
+  {
+    "airport": "KPHX",
+    "title": "Flightbeam Studios – KPHX Phoenix Sky Harbor International Airport",
+    "author": "Flightbeam Studios",
+    "version": "v1.0.0",
+    "date": "2026-12-14",
+    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/12/3152bc0c3f807660511d2bb7794d4245cbad59c3.jpg",
+    "url": "https://sceneryaddons.org/flightbeam-studios-kphx-phoenix-sky-harbor-international-airport-msfs-2024/"
+  },
   {
     "airport": "SKRG",
     "title": "V Pilot Designs – SKRG Jose Maria Cordova International Airport",
@@ -109,15 +163,6 @@ const SCENERY_AUTO = [
     "date": "2026-12-10",
     "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/11/6cec5e696b49afbd0289fa6115acf09d30ebe527.jpg",
     "url": "https://sceneryaddons.org/gaya-simulations-ksba-santa-barbara-municipal-airport-msfs-2024/"
-  },
-  {
-    "airport": "KATL",
-    "title": "Orbx – KATL Hartsfield–Jackson Atlanta International Airport",
-    "author": "Orbx",
-    "version": "v1.5.0",
-    "date": "2026-12-10",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/06/16221ecea74dba8795f202ef1e0961a7483d5356.jpg",
-    "url": "https://sceneryaddons.org/orbx-katl-hartsfield-jackson-atlanta-international-airport-msfs-2024/"
   },
   {
     "airport": "LDPL",
@@ -271,15 +316,6 @@ const SCENERY_AUTO = [
     "date": "2026-11-28",
     "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/11/397fcb71387fdeb8e904f4ec2294113b41ab5d4d.jpg",
     "url": "https://sceneryaddons.org/taimodels-kgrr-grand-rapids-gerald-r-ford-international-airport-msfs-2024/"
-  },
-  {
-    "airport": "LOWW",
-    "title": "Gaya Simulations – LOWW Vienna International Airport",
-    "author": "Gaya Simulations",
-    "version": "v1.0.0",
-    "date": "2026-11-28",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/11/2cb1f58962033deeb4ba0e07d4eac0e3f6a01f84.jpg",
-    "url": "https://sceneryaddons.org/gaya-simulations-loww-vienna-international-airport-msfs-2024/"
   },
   {
     "airport": "ZSSS",
@@ -651,15 +687,6 @@ const SCENERY_AUTO = [
     "url": "https://sceneryaddons.org/inibuilds-leib-ibiza-airport-msfs-2024/"
   },
   {
-    "airport": "EGLL",
-    "title": "iniBuilds – EGLL Heathrow Airport",
-    "author": "iniBuilds",
-    "version": "v1.1.1",
-    "date": "2026-11-12",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/03/73b60a4f6443af7d490732b04016b9c071e4e76d.jpg",
-    "url": "https://sceneryaddons.org/inibuilds-egll-heathrow-airport-msfs-2024/"
-  },
-  {
     "airport": "KPSP",
     "title": "iniBuilds – KPSP Palm Springs International Airport",
     "author": "iniBuilds",
@@ -712,33 +739,6 @@ const SCENERY_AUTO = [
     "date": "2026-11-05",
     "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/11/6ddc7cc67c25a2658b5f362db14ddde6a88d8b4b.jpg",
     "url": "https://sceneryaddons.org/inibuilds-kmsy-louis-armstrong-new-orleans-international-airport-msfs-2024/"
-  },
-  {
-    "airport": "RPVM",
-    "title": "CloudSurf Asia Simulations – RPVM Mactan–Cebu International Airport",
-    "author": "CloudSurf Asia Simulations",
-    "version": "v1.1.0",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2024/07/63a9c3cbae5cbf065de404b24a74abaa4e0b053f.jpg",
-    "url": "https://sceneryaddons.org/cloudsurf-asia-simulations-rpvm-mactan-cebu-international-airport/"
-  },
-  {
-    "airport": "KBOS",
-    "title": "FlyTampa – KBOS General Edward Lawrence Logan International / Boston Logan Airport",
-    "author": "FlyTampa",
-    "version": "v2.1.0",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2026/01/2f3ab090164ca71c94a81a663c141f3792294bb4.jpg",
-    "url": "https://sceneryaddons.org/flytampa-kbos-general-edward-lawrence-logan-international-boston-logan-airport/"
-  },
-  {
-    "airport": "EGCC",
-    "title": "iniBuilds – EGCC Manchester Airport",
-    "author": "iniBuilds",
-    "version": "v1.2.0",
-    "date": "2026-11-04",
-    "thumb": "https://sceneryaddons.org/wp-content/uploads/2025/11/eec0d82e7ffa05a0f257ac5ee4ae3e1b7a3a5b69.jpg",
-    "url": "https://sceneryaddons.org/inibuilds-egcc-manchester-airport-msfs-2024/"
   },
   {
     "airport": "VCBI",
