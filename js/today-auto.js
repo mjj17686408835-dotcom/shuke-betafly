@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-14",
-  "generated": "2026-12-14T09:45:12.811Z",
-  "icao": "OMDB",
+  "date": "2026-12-15",
+  "generated": "2026-12-15T15:50:49.157Z",
+  "icao": "KPHX",
   "picks": [
     {
-      "icao": "OMDB",
+      "icao": "KPHX",
       "role": "hub",
-      "name": "Dubai International Airport",
-      "city": "Dubai",
-      "country": "AE",
-      "elev": 19,
-      "rwy": 4447,
-      "score": 118.4,
+      "name": "Phoenix Sky Harbor International Airport",
+      "city": "Phoenix",
+      "country": "US",
+      "elev": 346,
+      "rwy": 3502,
+      "score": 130.4,
       "weather": {
         "text": "晴",
-        "temp": 27,
+        "temp": 8,
         "cloud": 0,
-        "vis": 31540,
-        "wind": 9,
+        "vis": 39600,
+        "wind": 5,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-14/OMDB.jpg"
+      "photo": "images/picks/2026-12-15/KPHX.jpg"
     },
     {
-      "icao": "ZPPP",
+      "icao": "SKRG",
       "role": "challenge",
-      "name": "Kunming Changshui International Airport",
-      "city": "Kunming",
-      "country": "CN",
-      "elev": 2104,
-      "rwy": 4500,
-      "score": 76.1,
+      "name": "Jose Maria Córdova International Airport",
+      "city": "Medellín",
+      "country": "CO",
+      "elev": 2120,
+      "rwy": 3440,
+      "score": 125.3,
       "weather": {
         "text": "晴",
-        "temp": 15,
-        "cloud": 5,
-        "vis": 34980,
-        "wind": 27,
+        "temp": 23,
+        "cloud": 3,
+        "vis": 48520,
+        "wind": 11,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/airports/ZPPP.jpg"
+      "photo": "images/picks/2026-12-15/SKRG.jpg"
     },
     {
-      "icao": "EGPC",
+      "icao": "CYXY",
       "role": "scenic",
-      "name": "Wick John O'Groats Airport",
-      "city": "Wick",
-      "country": "GB",
-      "elev": 38,
-      "rwy": 1831,
-      "score": -5.5,
+      "name": "Whitehorse / Erik Nielsen International Airport",
+      "city": "Whitehorse",
+      "country": "CA",
+      "elev": 706,
+      "rwy": 2895,
+      "score": 23.5,
       "weather": {
-        "text": "阴",
-        "temp": 11,
-        "cloud": 100,
-        "vis": 15420,
+        "text": "晴",
+        "temp": -12,
+        "cloud": 13,
+        "vis": 91480,
         "wind": 10,
-        "isDay": true,
-        "code": 3
+        "isDay": false,
+        "code": 0
       },
-      "photo": "images/picks/2026-12-14/EGPC.jpg"
+      "photo": "images/picks/2026-12-15/CYXY.jpg"
     }
   ],
   "history": [
-    "UIII",
-    "CYGR",
-    "ESNS",
     "ZSSS",
     "KEYW",
     "EGPC",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "EGPC",
     "OMDB",
     "ZPPP",
-    "EGPC"
+    "EGPC",
+    "KPHX",
+    "SKRG",
+    "CYXY"
   ]
 };
