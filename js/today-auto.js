@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-15",
-  "generated": "2026-12-15T15:50:49.157Z",
-  "icao": "KPHX",
+  "date": "2026-12-16",
+  "generated": "2026-12-16T09:39:12.370Z",
+  "icao": "VCBI",
   "picks": [
     {
-      "icao": "KPHX",
+      "icao": "VCBI",
       "role": "hub",
-      "name": "Phoenix Sky Harbor International Airport",
-      "city": "Phoenix",
-      "country": "US",
-      "elev": 346,
-      "rwy": 3502,
-      "score": 130.4,
+      "name": "Bandaranaike International Colombo Airport",
+      "city": "Colombo",
+      "country": "LK",
+      "elev": 9,
+      "rwy": 3350,
+      "score": 117.6,
       "weather": {
         "text": "晴",
-        "temp": 8,
+        "temp": 31,
         "cloud": 0,
-        "vis": 39600,
-        "wind": 5,
+        "vis": 24960,
+        "wind": 18,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-15/KPHX.jpg"
+      "photo": "images/picks/2026-12-16/VCBI.jpg"
     },
     {
-      "icao": "SKRG",
+      "icao": "KSBA",
       "role": "challenge",
-      "name": "Jose Maria Córdova International Airport",
-      "city": "Medellín",
-      "country": "CO",
-      "elev": 2120,
-      "rwy": 3440,
-      "score": 125.3,
+      "name": "Santa Barbara Municipal Airport",
+      "city": "Santa Barbara",
+      "country": "US",
+      "elev": 4,
+      "rwy": 1840,
+      "score": 102.3,
       "weather": {
         "text": "晴",
-        "temp": 23,
-        "cloud": 3,
-        "vis": 48520,
-        "wind": 11,
-        "isDay": true,
-        "code": 0
-      },
-      "photo": "images/picks/2026-12-15/SKRG.jpg"
-    },
-    {
-      "icao": "CYXY",
-      "role": "scenic",
-      "name": "Whitehorse / Erik Nielsen International Airport",
-      "city": "Whitehorse",
-      "country": "CA",
-      "elev": 706,
-      "rwy": 2895,
-      "score": 23.5,
-      "weather": {
-        "text": "晴",
-        "temp": -12,
-        "cloud": 13,
-        "vis": 91480,
-        "wind": 10,
+        "temp": 14,
+        "cloud": 0,
+        "vis": 47600,
+        "wind": 7,
         "isDay": false,
         "code": 0
       },
-      "photo": "images/picks/2026-12-15/CYXY.jpg"
+      "photo": "images/picks/2026-12-16/KSBA.jpg"
+    },
+    {
+      "icao": "ESNS",
+      "role": "scenic",
+      "name": "Skellefteå Airport",
+      "city": "Skellefteå",
+      "country": "SE",
+      "elev": 48,
+      "rwy": 2520,
+      "score": 30.9,
+      "weather": {
+        "text": "阴",
+        "temp": -12,
+        "cloud": 100,
+        "vis": 220,
+        "wind": 4,
+        "isDay": true,
+        "code": 3
+      },
+      "photo": "images/picks/2026-12-16/ESNS.jpg"
     }
   ],
   "history": [
-    "ZSSS",
-    "KEYW",
-    "EGPC",
     "ZBAA",
     "KSNA",
     "CYFB",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "EGPC",
     "KPHX",
     "SKRG",
-    "CYXY"
+    "CYXY",
+    "VCBI",
+    "KSBA",
+    "ESNS"
   ]
 };
