@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-16",
-  "generated": "2026-12-16T09:39:12.370Z",
-  "icao": "VCBI",
+  "date": "2026-12-17",
+  "generated": "2026-12-17T01:57:31.795Z",
+  "icao": "VVTS",
   "picks": [
     {
-      "icao": "VCBI",
+      "icao": "VVTS",
       "role": "hub",
-      "name": "Bandaranaike International Colombo Airport",
-      "city": "Colombo",
-      "country": "LK",
-      "elev": 9,
-      "rwy": 3350,
-      "score": 117.6,
+      "name": "Tan Son Nhat International Airport",
+      "city": "Ho Chi Minh City",
+      "country": "VN",
+      "elev": 10,
+      "rwy": 3800,
+      "score": 119.1,
       "weather": {
         "text": "晴",
         "temp": 31,
-        "cloud": 0,
-        "vis": 24960,
-        "wind": 18,
+        "cloud": 5,
+        "vis": 23480,
+        "wind": 8,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-16/VCBI.jpg"
+      "photo": "images/picks/2026-12-17/VVTS.jpg"
     },
     {
-      "icao": "KSBA",
+      "icao": "ZULS",
       "role": "challenge",
-      "name": "Santa Barbara Municipal Airport",
-      "city": "Santa Barbara",
-      "country": "US",
-      "elev": 4,
-      "rwy": 1840,
-      "score": 102.3,
+      "name": "Lhasa Gonggar International Airport",
+      "city": "Shannan (Gonggar)",
+      "country": "CN",
+      "elev": 3570,
+      "rwy": 4000,
+      "score": 86.6,
       "weather": {
         "text": "晴",
-        "temp": 14,
+        "temp": -1,
+        "cloud": 5,
+        "vis": 47240,
+        "wind": 5,
+        "isDay": true,
+        "code": 0
+      },
+      "photo": "images/airports/ZULS.jpg"
+    },
+    {
+      "icao": "KPHX",
+      "role": "scenic",
+      "name": "Phoenix Sky Harbor International Airport",
+      "city": "Phoenix",
+      "country": "US",
+      "elev": 346,
+      "rwy": 3502,
+      "score": 47.8,
+      "weather": {
+        "text": "晴",
+        "temp": 13,
         "cloud": 0,
-        "vis": 47600,
-        "wind": 7,
+        "vis": 56600,
+        "wind": 9,
         "isDay": false,
         "code": 0
       },
-      "photo": "images/picks/2026-12-16/KSBA.jpg"
-    },
-    {
-      "icao": "ESNS",
-      "role": "scenic",
-      "name": "Skellefteå Airport",
-      "city": "Skellefteå",
-      "country": "SE",
-      "elev": 48,
-      "rwy": 2520,
-      "score": 30.9,
-      "weather": {
-        "text": "阴",
-        "temp": -12,
-        "cloud": 100,
-        "vis": 220,
-        "wind": 4,
-        "isDay": true,
-        "code": 3
-      },
-      "photo": "images/picks/2026-12-16/ESNS.jpg"
+      "photo": "images/picks/2026-12-17/KPHX.jpg"
     }
   ],
   "history": [
-    "ZBAA",
-    "KSNA",
-    "CYFB",
     "VNKT",
     "ZPPP",
     "PAJN",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "CYXY",
     "VCBI",
     "KSBA",
-    "ESNS"
+    "ESNS",
+    "VVTS",
+    "ZULS",
+    "KPHX"
   ]
 };
