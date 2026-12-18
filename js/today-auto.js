@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-17",
-  "generated": "2026-12-17T01:57:31.795Z",
-  "icao": "VVTS",
+  "date": "2026-12-18",
+  "generated": "2026-12-18T01:03:50.750Z",
+  "icao": "ZBAA",
   "picks": [
     {
-      "icao": "VVTS",
+      "icao": "ZBAA",
       "role": "hub",
-      "name": "Tan Son Nhat International Airport",
-      "city": "Ho Chi Minh City",
-      "country": "VN",
-      "elev": 10,
-      "rwy": 3800,
-      "score": 119.1,
-      "weather": {
-        "text": "晴",
-        "temp": 31,
-        "cloud": 5,
-        "vis": 23480,
-        "wind": 8,
-        "isDay": true,
-        "code": 0
-      },
-      "photo": "images/picks/2026-12-17/VVTS.jpg"
-    },
-    {
-      "icao": "ZULS",
-      "role": "challenge",
-      "name": "Lhasa Gonggar International Airport",
-      "city": "Shannan (Gonggar)",
+      "name": "Beijing Capital International Airport",
+      "city": "Beijing",
       "country": "CN",
-      "elev": 3570,
-      "rwy": 4000,
-      "score": 86.6,
+      "elev": 35,
+      "rwy": 3800,
+      "score": 125.6,
       "weather": {
         "text": "晴",
-        "temp": -1,
-        "cloud": 5,
-        "vis": 47240,
-        "wind": 5,
+        "temp": -5,
+        "cloud": 12,
+        "vis": 19460,
+        "wind": 13,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/airports/ZULS.jpg"
+      "photo": "images/airports/ZBAA.jpg"
     },
     {
-      "icao": "KPHX",
-      "role": "scenic",
-      "name": "Phoenix Sky Harbor International Airport",
-      "city": "Phoenix",
-      "country": "US",
-      "elev": 346,
-      "rwy": 3502,
-      "score": 47.8,
+      "icao": "SKRG",
+      "role": "challenge",
+      "name": "Jose Maria Córdova International Airport",
+      "city": "Medellín",
+      "country": "CO",
+      "elev": 2120,
+      "rwy": 3440,
+      "score": 12.5,
       "weather": {
-        "text": "晴",
-        "temp": 13,
-        "cloud": 0,
-        "vis": 56600,
-        "wind": 9,
+        "text": "多云",
+        "temp": 16,
+        "cloud": 50,
+        "vis": 5460,
+        "wind": 4,
         "isDay": false,
-        "code": 0
+        "code": 2
       },
-      "photo": "images/picks/2026-12-17/KPHX.jpg"
+      "photo": "images/picks/2026-12-18/SKRG.jpg"
+    },
+    {
+      "icao": "PAJN",
+      "role": "scenic",
+      "name": "Juneau International Airport",
+      "city": "Juneau",
+      "country": "US",
+      "elev": 6,
+      "rwy": 2700,
+      "score": -89.5,
+      "weather": {
+        "text": "毛毛雨",
+        "temp": 5,
+        "cloud": 100,
+        "vis": 620,
+        "wind": 21,
+        "isDay": false,
+        "code": 55
+      },
+      "photo": "images/airports/PAJN.jpg"
     }
   ],
   "history": [
-    "VNKT",
-    "ZPPP",
-    "PAJN",
     "VYMD",
     "KASE",
     "LGSK",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "ESNS",
     "VVTS",
     "ZULS",
-    "KPHX"
+    "KPHX",
+    "ZBAA",
+    "SKRG",
+    "PAJN"
   ]
 };
