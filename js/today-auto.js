@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-18",
-  "generated": "2026-12-18T01:03:50.750Z",
-  "icao": "ZBAA",
+  "date": "2026-12-19",
+  "generated": "2026-12-19T00:57:08.155Z",
+  "icao": "VTSP",
   "picks": [
     {
-      "icao": "ZBAA",
+      "icao": "VTSP",
       "role": "hub",
-      "name": "Beijing Capital International Airport",
-      "city": "Beijing",
-      "country": "CN",
-      "elev": 35,
-      "rwy": 3800,
-      "score": 125.6,
+      "name": "Phuket International Airport",
+      "city": "Phuket",
+      "country": "TH",
+      "elev": 25,
+      "rwy": 3100,
+      "score": 114.9,
       "weather": {
         "text": "晴",
-        "temp": -5,
-        "cloud": 12,
-        "vis": 19460,
-        "wind": 13,
+        "temp": 28,
+        "cloud": 6,
+        "vis": 23700,
+        "wind": 11,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/airports/ZBAA.jpg"
+      "photo": "images/picks/2026-12-19/VTSP.jpg"
     },
     {
-      "icao": "SKRG",
+      "icao": "KSNA",
       "role": "challenge",
-      "name": "Jose Maria Córdova International Airport",
-      "city": "Medellín",
-      "country": "CO",
-      "elev": 2120,
-      "rwy": 3440,
-      "score": 12.5,
+      "name": "John Wayne Orange County International Airport",
+      "city": "Santa Ana",
+      "country": "US",
+      "elev": 17,
+      "rwy": 1737,
+      "score": 122.7,
       "weather": {
-        "text": "多云",
-        "temp": 16,
-        "cloud": 50,
-        "vis": 5460,
-        "wind": 4,
-        "isDay": false,
-        "code": 2
+        "text": "晴",
+        "temp": 20,
+        "cloud": 0,
+        "vis": 33200,
+        "wind": 7,
+        "isDay": true,
+        "code": 0
       },
-      "photo": "images/picks/2026-12-18/SKRG.jpg"
+      "photo": "images/picks/2026-12-19/KSNA.jpg"
     },
     {
-      "icao": "PAJN",
+      "icao": "CYXY",
       "role": "scenic",
-      "name": "Juneau International Airport",
-      "city": "Juneau",
-      "country": "US",
-      "elev": 6,
-      "rwy": 2700,
-      "score": -89.5,
+      "name": "Whitehorse / Erik Nielsen International Airport",
+      "city": "Whitehorse",
+      "country": "CA",
+      "elev": 706,
+      "rwy": 2895,
+      "score": -8,
       "weather": {
-        "text": "毛毛雨",
-        "temp": 5,
-        "cloud": 100,
-        "vis": 620,
-        "wind": 21,
+        "text": "阴",
+        "temp": -7,
+        "cloud": 83,
+        "vis": 88440,
+        "wind": 10,
         "isDay": false,
-        "code": 55
+        "code": 3
       },
-      "photo": "images/airports/PAJN.jpg"
+      "photo": "images/picks/2026-12-19/CYXY.jpg"
     }
   ],
   "history": [
-    "VYMD",
-    "KASE",
-    "LGSK",
     "LEIB",
     "LXGB",
     "CYXY",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "KPHX",
     "ZBAA",
     "SKRG",
-    "PAJN"
+    "PAJN",
+    "VTSP",
+    "KSNA",
+    "CYXY"
   ]
 };
