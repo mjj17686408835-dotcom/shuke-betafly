@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-19",
-  "generated": "2026-12-19T00:57:08.155Z",
-  "icao": "VTSP",
+  "date": "2026-12-20",
+  "generated": "2026-12-20T00:14:42.510Z",
+  "icao": "KLAS",
   "picks": [
     {
-      "icao": "VTSP",
+      "icao": "KLAS",
       "role": "hub",
-      "name": "Phuket International Airport",
-      "city": "Phuket",
-      "country": "TH",
-      "elev": 25,
-      "rwy": 3100,
-      "score": 114.9,
-      "weather": {
-        "text": "晴",
-        "temp": 28,
-        "cloud": 6,
-        "vis": 23700,
-        "wind": 11,
-        "isDay": true,
-        "code": 0
-      },
-      "photo": "images/picks/2026-12-19/VTSP.jpg"
-    },
-    {
-      "icao": "KSNA",
-      "role": "challenge",
-      "name": "John Wayne Orange County International Airport",
-      "city": "Santa Ana",
+      "name": "Harry Reid International Airport",
+      "city": "Las Vegas",
       "country": "US",
-      "elev": 17,
-      "rwy": 1737,
-      "score": 122.7,
+      "elev": 665,
+      "rwy": 4522,
+      "score": 118.4,
       "weather": {
         "text": "晴",
-        "temp": 20,
+        "temp": 16,
         "cloud": 0,
-        "vis": 33200,
-        "wind": 7,
+        "vis": 76000,
+        "wind": 4,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-19/KSNA.jpg"
+      "photo": "images/picks/2026-12-20/KLAS.jpg"
     },
     {
-      "icao": "CYXY",
-      "role": "scenic",
-      "name": "Whitehorse / Erik Nielsen International Airport",
-      "city": "Whitehorse",
-      "country": "CA",
-      "elev": 706,
-      "rwy": 2895,
-      "score": -8,
+      "icao": "NZQN",
+      "role": "challenge",
+      "name": "Queenstown Airport",
+      "city": "Queenstown",
+      "country": "NZ",
+      "elev": 357,
+      "rwy": 1891,
+      "score": 77.7,
       "weather": {
         "text": "阴",
-        "temp": -7,
-        "cloud": 83,
-        "vis": 88440,
-        "wind": 10,
+        "temp": 12,
+        "cloud": 100,
+        "vis": 65980,
+        "wind": 14,
+        "isDay": true,
+        "code": 3
+      },
+      "photo": "images/airports/NZQN.jpg"
+    },
+    {
+      "icao": "ESNS",
+      "role": "scenic",
+      "name": "Skellefteå Airport",
+      "city": "Skellefteå",
+      "country": "SE",
+      "elev": 48,
+      "rwy": 2520,
+      "score": -15.7,
+      "weather": {
+        "text": "阴",
+        "temp": 1,
+        "cloud": 100,
+        "vis": 41820,
+        "wind": 7,
         "isDay": false,
         "code": 3
       },
-      "photo": "images/picks/2026-12-19/CYXY.jpg"
+      "photo": "images/picks/2026-12-20/ESNS.jpg"
     }
   ],
   "history": [
-    "LEIB",
-    "LXGB",
-    "CYXY",
     "EGLL",
     "EIWF",
     "LGSK",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "PAJN",
     "VTSP",
     "KSNA",
-    "CYXY"
+    "CYXY",
+    "KLAS",
+    "NZQN",
+    "ESNS"
   ]
 };
