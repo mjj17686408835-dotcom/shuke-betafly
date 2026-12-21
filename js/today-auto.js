@@ -3,49 +3,49 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-20",
-  "generated": "2026-12-20T00:14:42.510Z",
-  "icao": "KLAS",
+  "date": "2026-12-21",
+  "generated": "2026-12-21T00:49:55.669Z",
+  "icao": "ZGGG",
   "picks": [
     {
-      "icao": "KLAS",
+      "icao": "ZGGG",
       "role": "hub",
-      "name": "Harry Reid International Airport",
-      "city": "Las Vegas",
-      "country": "US",
-      "elev": 665,
-      "rwy": 4522,
-      "score": 118.4,
+      "name": "Guangzhou Baiyun International Airport",
+      "city": "Guangzhou (Huadu)",
+      "country": "CN",
+      "elev": 15,
+      "rwy": 3800,
+      "score": 131,
       "weather": {
         "text": "晴",
-        "temp": 16,
+        "temp": 6,
         "cloud": 0,
-        "vis": 76000,
-        "wind": 4,
+        "vis": 17600,
+        "wind": 12,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/picks/2026-12-20/KLAS.jpg"
+      "photo": "images/airports/ZGGG.jpg"
     },
     {
-      "icao": "NZQN",
+      "icao": "LXGB",
       "role": "challenge",
-      "name": "Queenstown Airport",
-      "city": "Queenstown",
-      "country": "NZ",
-      "elev": 357,
-      "rwy": 1891,
-      "score": 77.7,
+      "name": "Gibraltar Airport",
+      "city": "Gibraltar",
+      "country": "GI",
+      "elev": 4,
+      "rwy": 1829,
+      "score": 110.1,
       "weather": {
-        "text": "阴",
+        "text": "晴",
         "temp": 12,
-        "cloud": 100,
-        "vis": 65980,
-        "wind": 14,
-        "isDay": true,
-        "code": 3
+        "cloud": 0,
+        "vis": 38080,
+        "wind": 16,
+        "isDay": false,
+        "code": 0
       },
-      "photo": "images/airports/NZQN.jpg"
+      "photo": "images/airports/LXGB.jpg"
     },
     {
       "icao": "ESNS",
@@ -60,18 +60,15 @@ const TODAY_AUTO = {
         "text": "阴",
         "temp": 1,
         "cloud": 100,
-        "vis": 41820,
-        "wind": 7,
+        "vis": 55520,
+        "wind": 9,
         "isDay": false,
         "code": 3
       },
-      "photo": "images/picks/2026-12-20/ESNS.jpg"
+      "photo": "images/picks/2026-12-21/ESNS.jpg"
     }
   ],
   "history": [
-    "EGLL",
-    "EIWF",
-    "LGSK",
     "VIDP",
     "ZULS",
     "EGPC",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "CYXY",
     "KLAS",
     "NZQN",
+    "ESNS",
+    "ZGGG",
+    "LXGB",
     "ESNS"
   ]
 };
