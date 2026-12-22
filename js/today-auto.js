@@ -3,75 +3,72 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-21",
-  "generated": "2026-12-21T00:49:55.669Z",
-  "icao": "ZGGG",
+  "date": "2026-12-22",
+  "generated": "2026-12-22T02:55:54.836Z",
+  "icao": "ZSSS",
   "picks": [
     {
-      "icao": "ZGGG",
+      "icao": "ZSSS",
       "role": "hub",
-      "name": "Guangzhou Baiyun International Airport",
-      "city": "Guangzhou (Huadu)",
+      "name": "Shanghai Hongqiao International Airport",
+      "city": "Shanghai (Minhang)",
       "country": "CN",
-      "elev": 15,
-      "rwy": 3800,
-      "score": 131,
+      "elev": 3,
+      "rwy": 3400,
+      "score": 127.2,
       "weather": {
         "text": "晴",
-        "temp": 6,
+        "temp": 8,
         "cloud": 0,
-        "vis": 17600,
-        "wind": 12,
+        "vis": 18760,
+        "wind": 6,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/airports/ZGGG.jpg"
+      "photo": "images/airports/ZSSS.jpg"
     },
     {
-      "icao": "LXGB",
+      "icao": "KASE",
       "role": "challenge",
-      "name": "Gibraltar Airport",
-      "city": "Gibraltar",
-      "country": "GI",
-      "elev": 4,
-      "rwy": 1829,
-      "score": 110.1,
+      "name": "Aspen-Pitkin County Airport (Sardy Field)",
+      "city": "Aspen",
+      "country": "US",
+      "elev": 2384,
+      "rwy": 2440,
+      "score": 95.4,
       "weather": {
-        "text": "晴",
-        "temp": 12,
-        "cloud": 0,
-        "vis": 38080,
-        "wind": 16,
+        "text": "大部晴朗",
+        "temp": 0,
+        "cloud": 32,
+        "vis": 50900,
+        "wind": 13,
         "isDay": false,
-        "code": 0
+        "code": 1
       },
-      "photo": "images/airports/LXGB.jpg"
+      "photo": "images/airports/KASE.jpg"
     },
     {
-      "icao": "ESNS",
+      "icao": "PAJN",
       "role": "scenic",
-      "name": "Skellefteå Airport",
-      "city": "Skellefteå",
-      "country": "SE",
-      "elev": 48,
-      "rwy": 2520,
-      "score": -15.7,
+      "name": "Juneau International Airport",
+      "city": "Juneau",
+      "country": "US",
+      "elev": 6,
+      "rwy": 2700,
+      "score": -18.2,
       "weather": {
         "text": "阴",
-        "temp": 1,
-        "cloud": 100,
-        "vis": 55520,
-        "wind": 9,
+        "temp": -2,
+        "cloud": 89,
+        "vis": 60480,
+        "wind": 7,
         "isDay": false,
         "code": 3
       },
-      "photo": "images/picks/2026-12-21/ESNS.jpg"
+      "photo": "images/airports/PAJN.jpg"
     }
   ],
   "history": [
-    "VIDP",
-    "ZULS",
-    "EGPC",
     "VHHH",
     "VQPR",
     "EGPC",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "ESNS",
     "ZGGG",
     "LXGB",
-    "ESNS"
+    "ESNS",
+    "ZSSS",
+    "KASE",
+    "PAJN"
   ]
 };
