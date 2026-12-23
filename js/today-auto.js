@@ -3,49 +3,49 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-22",
-  "generated": "2026-12-22T02:55:54.836Z",
-  "icao": "ZSSS",
+  "date": "2026-12-23",
+  "generated": "2026-12-23T01:51:01.210Z",
+  "icao": "ZWWW",
   "picks": [
     {
-      "icao": "ZSSS",
+      "icao": "ZWWW",
       "role": "hub",
-      "name": "Shanghai Hongqiao International Airport",
-      "city": "Shanghai (Minhang)",
+      "name": "Ürümqi Tianshan International Airport",
+      "city": "Ürümqi",
       "country": "CN",
-      "elev": 3,
-      "rwy": 3400,
-      "score": 127.2,
+      "elev": 648,
+      "rwy": 3600,
+      "score": 87.8,
+      "weather": {
+        "text": "阴",
+        "temp": -12,
+        "cloud": 96,
+        "vis": 19740,
+        "wind": 5,
+        "isDay": true,
+        "code": 3
+      },
+      "photo": "images/airports/ZWWW.jpg"
+    },
+    {
+      "icao": "NZQN",
+      "role": "challenge",
+      "name": "Queenstown Airport",
+      "city": "Queenstown",
+      "country": "NZ",
+      "elev": 357,
+      "rwy": 1891,
+      "score": 48.7,
       "weather": {
         "text": "晴",
-        "temp": 8,
-        "cloud": 0,
-        "vis": 18760,
-        "wind": 6,
+        "temp": 23,
+        "cloud": 9,
+        "vis": 67820,
+        "wind": 8,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/airports/ZSSS.jpg"
-    },
-    {
-      "icao": "KASE",
-      "role": "challenge",
-      "name": "Aspen-Pitkin County Airport (Sardy Field)",
-      "city": "Aspen",
-      "country": "US",
-      "elev": 2384,
-      "rwy": 2440,
-      "score": 95.4,
-      "weather": {
-        "text": "大部晴朗",
-        "temp": 0,
-        "cloud": 32,
-        "vis": 50900,
-        "wind": 13,
-        "isDay": false,
-        "code": 1
-      },
-      "photo": "images/airports/KASE.jpg"
+      "photo": "images/airports/NZQN.jpg"
     },
     {
       "icao": "PAJN",
@@ -55,23 +55,20 @@ const TODAY_AUTO = {
       "country": "US",
       "elev": 6,
       "rwy": 2700,
-      "score": -18.2,
+      "score": -59.6,
       "weather": {
-        "text": "阴",
-        "temp": -2,
-        "cloud": 89,
-        "vis": 60480,
-        "wind": 7,
+        "text": "毛毛雨",
+        "temp": 3,
+        "cloud": 100,
+        "vis": 11600,
+        "wind": 18,
         "isDay": false,
-        "code": 3
+        "code": 51
       },
       "photo": "images/airports/PAJN.jpg"
     }
   ],
   "history": [
-    "VHHH",
-    "VQPR",
-    "EGPC",
     "OMDB",
     "ZPPP",
     "EGPC",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "ESNS",
     "ZSSS",
     "KASE",
+    "PAJN",
+    "ZWWW",
+    "NZQN",
     "PAJN"
   ]
 };
