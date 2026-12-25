@@ -3,49 +3,49 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-24",
-  "generated": "2026-12-24T02:01:19.930Z",
-  "icao": "VNKT",
+  "date": "2026-12-25",
+  "generated": "2026-12-25T01:57:54.499Z",
+  "icao": "ZBAA",
   "picks": [
     {
-      "icao": "VNKT",
+      "icao": "ZBAA",
       "role": "hub",
-      "name": "Tribhuvan International Airport",
-      "city": "Kathmandu",
-      "country": "NP",
-      "elev": 1338,
-      "rwy": 3350,
-      "score": 108,
+      "name": "Beijing Capital International Airport",
+      "city": "Beijing",
+      "country": "CN",
+      "elev": 35,
+      "rwy": 3800,
+      "score": 60.9,
       "weather": {
-        "text": "大部晴朗",
-        "temp": 12,
-        "cloud": 25,
-        "vis": 12220,
-        "wind": 1,
+        "text": "晴",
+        "temp": -8,
+        "cloud": 0,
+        "vis": 19620,
+        "wind": 26,
         "isDay": true,
-        "code": 1
+        "code": 0
       },
-      "photo": "images/airports/VNKT.jpg"
+      "photo": "images/airports/ZBAA.jpg"
     },
     {
-      "icao": "ZULS",
+      "icao": "VQPR",
       "role": "challenge",
-      "name": "Lhasa Gonggar International Airport",
-      "city": "Shannan (Gonggar)",
-      "country": "CN",
-      "elev": 3570,
-      "rwy": 4000,
-      "score": 65,
+      "name": "Paro International Airport",
+      "city": "Paro",
+      "country": "BT",
+      "elev": 2245,
+      "rwy": 2265,
+      "score": 99.9,
       "weather": {
-        "text": "大部晴朗",
-        "temp": 3,
-        "cloud": 33,
-        "vis": 11880,
+        "text": "晴",
+        "temp": 8,
+        "cloud": 6,
+        "vis": 1240,
         "wind": 2,
         "isDay": true,
-        "code": 1
+        "code": 0
       },
-      "photo": "images/airports/ZULS.jpg"
+      "photo": "images/airports/VQPR.jpg"
     },
     {
       "icao": "PAJN",
@@ -55,23 +55,20 @@ const TODAY_AUTO = {
       "country": "US",
       "elev": 6,
       "rwy": 2700,
-      "score": -61.6,
+      "score": -85.9,
       "weather": {
         "text": "毛毛雨",
-        "temp": 3,
-        "cloud": 100,
-        "vis": 12380,
-        "wind": 20,
+        "temp": 2,
+        "cloud": 97,
+        "vis": 1900,
+        "wind": 12,
         "isDay": false,
-        "code": 53
+        "code": 51
       },
       "photo": "images/airports/PAJN.jpg"
     }
   ],
   "history": [
-    "KPHX",
-    "SKRG",
-    "CYXY",
     "VCBI",
     "KSBA",
     "ESNS",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "PAJN",
     "VNKT",
     "ZULS",
+    "PAJN",
+    "ZBAA",
+    "VQPR",
     "PAJN"
   ]
 };
