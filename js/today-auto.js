@@ -3,8 +3,8 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-25",
-  "generated": "2026-12-25T01:57:54.499Z",
+  "date": "2026-12-26",
+  "generated": "2026-12-26T01:54:04.388Z",
   "icao": "ZBAA",
   "picks": [
     {
@@ -20,32 +20,32 @@ const TODAY_AUTO = {
         "text": "晴",
         "temp": -8,
         "cloud": 0,
-        "vis": 19620,
-        "wind": 26,
+        "vis": 19660,
+        "wind": 13,
         "isDay": true,
         "code": 0
       },
       "photo": "images/airports/ZBAA.jpg"
     },
     {
-      "icao": "VQPR",
+      "icao": "NZQN",
       "role": "challenge",
-      "name": "Paro International Airport",
-      "city": "Paro",
-      "country": "BT",
-      "elev": 2245,
-      "rwy": 2265,
-      "score": 99.9,
+      "name": "Queenstown Airport",
+      "city": "Queenstown",
+      "country": "NZ",
+      "elev": 357,
+      "rwy": 1891,
+      "score": 43.3,
       "weather": {
         "text": "晴",
-        "temp": 8,
-        "cloud": 6,
-        "vis": 1240,
-        "wind": 2,
+        "temp": 22,
+        "cloud": 1,
+        "vis": 8100,
+        "wind": 3,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/airports/VQPR.jpg"
+      "photo": "images/airports/NZQN.jpg"
     },
     {
       "icao": "PAJN",
@@ -55,23 +55,20 @@ const TODAY_AUTO = {
       "country": "US",
       "elev": 6,
       "rwy": 2700,
-      "score": -85.9,
+      "score": -34.2,
       "weather": {
-        "text": "毛毛雨",
-        "temp": 2,
-        "cloud": 97,
-        "vis": 1900,
-        "wind": 12,
+        "text": "阵雪",
+        "temp": 0,
+        "cloud": 100,
+        "vis": 9360,
+        "wind": 9,
         "isDay": false,
-        "code": 51
+        "code": 85
       },
       "photo": "images/airports/PAJN.jpg"
     }
   ],
   "history": [
-    "VCBI",
-    "KSBA",
-    "ESNS",
     "VVTS",
     "ZULS",
     "KPHX",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "PAJN",
     "ZBAA",
     "VQPR",
+    "PAJN",
+    "ZBAA",
+    "NZQN",
     "PAJN"
   ]
 };
