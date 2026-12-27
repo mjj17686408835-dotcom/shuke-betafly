@@ -3,8 +3,8 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-26",
-  "generated": "2026-12-26T01:54:04.388Z",
+  "date": "2026-12-27",
+  "generated": "2026-12-27T01:04:54.753Z",
   "icao": "ZBAA",
   "picks": [
     {
@@ -18,10 +18,10 @@ const TODAY_AUTO = {
       "score": 60.9,
       "weather": {
         "text": "晴",
-        "temp": -8,
+        "temp": -6,
         "cloud": 0,
         "vis": 19660,
-        "wind": 13,
+        "wind": 9,
         "isDay": true,
         "code": 0
       },
@@ -35,12 +35,12 @@ const TODAY_AUTO = {
       "country": "NZ",
       "elev": 357,
       "rwy": 1891,
-      "score": 43.3,
+      "score": 50,
       "weather": {
         "text": "晴",
-        "temp": 22,
-        "cloud": 1,
-        "vis": 8100,
+        "temp": 25,
+        "cloud": 6,
+        "vis": 65920,
         "wind": 3,
         "isDay": true,
         "code": 0
@@ -55,23 +55,20 @@ const TODAY_AUTO = {
       "country": "US",
       "elev": 6,
       "rwy": 2700,
-      "score": -34.2,
+      "score": -28.6,
       "weather": {
-        "text": "阵雪",
-        "temp": 0,
+        "text": "阴",
+        "temp": -2,
         "cloud": 100,
-        "vis": 9360,
-        "wind": 9,
+        "vis": 17900,
+        "wind": 4,
         "isDay": false,
-        "code": 85
+        "code": 3
       },
       "photo": "images/airports/PAJN.jpg"
     }
   ],
   "history": [
-    "VVTS",
-    "ZULS",
-    "KPHX",
     "ZBAA",
     "SKRG",
     "PAJN",
@@ -95,6 +92,9 @@ const TODAY_AUTO = {
     "PAJN",
     "ZBAA",
     "VQPR",
+    "PAJN",
+    "ZBAA",
+    "NZQN",
     "PAJN",
     "ZBAA",
     "NZQN",
