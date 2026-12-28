@@ -3,8 +3,8 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-27",
-  "generated": "2026-12-27T01:04:54.753Z",
+  "date": "2026-12-28",
+  "generated": "2026-12-28T01:46:28.071Z",
   "icao": "ZBAA",
   "picks": [
     {
@@ -15,37 +15,37 @@ const TODAY_AUTO = {
       "country": "CN",
       "elev": 35,
       "rwy": 3800,
-      "score": 60.9,
+      "score": 57.4,
       "weather": {
         "text": "晴",
-        "temp": -6,
-        "cloud": 0,
-        "vis": 19660,
-        "wind": 9,
+        "temp": -5,
+        "cloud": 8,
+        "vis": 18820,
+        "wind": 5,
         "isDay": true,
         "code": 0
       },
       "photo": "images/airports/ZBAA.jpg"
     },
     {
-      "icao": "NZQN",
+      "icao": "KASE",
       "role": "challenge",
-      "name": "Queenstown Airport",
-      "city": "Queenstown",
-      "country": "NZ",
-      "elev": 357,
-      "rwy": 1891,
-      "score": 50,
+      "name": "Aspen-Pitkin County Airport (Sardy Field)",
+      "city": "Aspen",
+      "country": "US",
+      "elev": 2384,
+      "rwy": 2440,
+      "score": 39.8,
       "weather": {
         "text": "晴",
-        "temp": 25,
-        "cloud": 6,
-        "vis": 65920,
-        "wind": 3,
-        "isDay": true,
+        "temp": -7,
+        "cloud": 0,
+        "vis": 41800,
+        "wind": 7,
+        "isDay": false,
         "code": 0
       },
-      "photo": "images/airports/NZQN.jpg"
+      "photo": "images/airports/KASE.jpg"
     },
     {
       "icao": "PAJN",
@@ -58,10 +58,10 @@ const TODAY_AUTO = {
       "score": -28.6,
       "weather": {
         "text": "阴",
-        "temp": -2,
+        "temp": 0,
         "cloud": 100,
-        "vis": 17900,
-        "wind": 4,
+        "vis": 19020,
+        "wind": 7,
         "isDay": false,
         "code": 3
       },
@@ -69,9 +69,6 @@ const TODAY_AUTO = {
     }
   ],
   "history": [
-    "ZBAA",
-    "SKRG",
-    "PAJN",
     "VTSP",
     "KSNA",
     "CYXY",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "PAJN",
     "ZBAA",
     "NZQN",
+    "PAJN",
+    "ZBAA",
+    "KASE",
     "PAJN"
   ]
 };
