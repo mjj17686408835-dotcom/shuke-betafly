@@ -3,8 +3,8 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-28",
-  "generated": "2026-12-28T01:46:28.071Z",
+  "date": "2026-12-29",
+  "generated": "2026-12-29T04:03:26.832Z",
   "icao": "ZBAA",
   "picks": [
     {
@@ -15,37 +15,37 @@ const TODAY_AUTO = {
       "country": "CN",
       "elev": 35,
       "rwy": 3800,
-      "score": 57.4,
+      "score": 60.9,
       "weather": {
         "text": "晴",
-        "temp": -5,
-        "cloud": 8,
-        "vis": 18820,
-        "wind": 5,
+        "temp": 1,
+        "cloud": 0,
+        "vis": 19720,
+        "wind": 7,
         "isDay": true,
         "code": 0
       },
       "photo": "images/airports/ZBAA.jpg"
     },
     {
-      "icao": "KASE",
+      "icao": "VQPR",
       "role": "challenge",
-      "name": "Aspen-Pitkin County Airport (Sardy Field)",
-      "city": "Aspen",
-      "country": "US",
-      "elev": 2384,
-      "rwy": 2440,
-      "score": 39.8,
+      "name": "Paro International Airport",
+      "city": "Paro",
+      "country": "BT",
+      "elev": 2245,
+      "rwy": 2265,
+      "score": 19.5,
       "weather": {
-        "text": "晴",
-        "temp": -7,
-        "cloud": 0,
-        "vis": 41800,
-        "wind": 7,
-        "isDay": false,
-        "code": 0
+        "text": "阴",
+        "temp": 13,
+        "cloud": 89,
+        "vis": 11400,
+        "wind": 4,
+        "isDay": true,
+        "code": 3
       },
-      "photo": "images/airports/KASE.jpg"
+      "photo": "images/airports/VQPR.jpg"
     },
     {
       "icao": "PAJN",
@@ -55,23 +55,20 @@ const TODAY_AUTO = {
       "country": "US",
       "elev": 6,
       "rwy": 2700,
-      "score": -28.6,
+      "score": -85,
       "weather": {
-        "text": "阴",
+        "text": "毛毛雨",
         "temp": 0,
-        "cloud": 100,
-        "vis": 19020,
-        "wind": 7,
+        "cloud": 93,
+        "vis": 4700,
+        "wind": 11,
         "isDay": false,
-        "code": 3
+        "code": 53
       },
       "photo": "images/airports/PAJN.jpg"
     }
   ],
   "history": [
-    "VTSP",
-    "KSNA",
-    "CYXY",
     "KLAS",
     "NZQN",
     "ESNS",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "PAJN",
     "ZBAA",
     "KASE",
+    "PAJN",
+    "ZBAA",
+    "VQPR",
     "PAJN"
   ]
 };
