@@ -3,49 +3,49 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-29",
-  "generated": "2026-12-29T04:03:26.832Z",
-  "icao": "ZBAA",
+  "date": "2026-12-30",
+  "generated": "2026-12-30T02:19:01.389Z",
+  "icao": "VNKT",
   "picks": [
     {
-      "icao": "ZBAA",
+      "icao": "VNKT",
       "role": "hub",
-      "name": "Beijing Capital International Airport",
-      "city": "Beijing",
-      "country": "CN",
-      "elev": 35,
-      "rwy": 3800,
-      "score": 60.9,
+      "name": "Tribhuvan International Airport",
+      "city": "Kathmandu",
+      "country": "NP",
+      "elev": 1338,
+      "rwy": 3350,
+      "score": 49.3,
       "weather": {
         "text": "晴",
-        "temp": 1,
+        "temp": 11,
         "cloud": 0,
-        "vis": 19720,
-        "wind": 7,
+        "vis": 9220,
+        "wind": 2,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/airports/ZBAA.jpg"
+      "photo": "images/airports/VNKT.jpg"
     },
     {
-      "icao": "VQPR",
+      "icao": "ZPPP",
       "role": "challenge",
-      "name": "Paro International Airport",
-      "city": "Paro",
-      "country": "BT",
-      "elev": 2245,
-      "rwy": 2265,
-      "score": 19.5,
+      "name": "Kunming Changshui International Airport",
+      "city": "Kunming",
+      "country": "CN",
+      "elev": 2104,
+      "rwy": 4500,
+      "score": 130.8,
       "weather": {
-        "text": "阴",
-        "temp": 13,
-        "cloud": 89,
-        "vis": 11400,
-        "wind": 4,
+        "text": "大部晴朗",
+        "temp": 14,
+        "cloud": 27,
+        "vis": 29100,
+        "wind": 18,
         "isDay": true,
-        "code": 3
+        "code": 1
       },
-      "photo": "images/airports/VQPR.jpg"
+      "photo": "images/airports/ZPPP.jpg"
     },
     {
       "icao": "PAJN",
@@ -55,23 +55,20 @@ const TODAY_AUTO = {
       "country": "US",
       "elev": 6,
       "rwy": 2700,
-      "score": -85,
+      "score": -22.3,
       "weather": {
-        "text": "毛毛雨",
-        "temp": 0,
-        "cloud": 93,
-        "vis": 4700,
+        "text": "阴",
+        "temp": -1,
+        "cloud": 98,
+        "vis": 78760,
         "wind": 11,
         "isDay": false,
-        "code": 53
+        "code": 3
       },
       "photo": "images/airports/PAJN.jpg"
     }
   ],
   "history": [
-    "KLAS",
-    "NZQN",
-    "ESNS",
     "ZGGG",
     "LXGB",
     "ESNS",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "PAJN",
     "ZBAA",
     "VQPR",
+    "PAJN",
+    "VNKT",
+    "ZPPP",
     "PAJN"
   ]
 };
