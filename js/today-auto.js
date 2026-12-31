@@ -3,49 +3,49 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-30",
-  "generated": "2026-12-30T02:19:01.389Z",
-  "icao": "VNKT",
+  "date": "2026-12-31",
+  "generated": "2026-12-31T02:00:20.790Z",
+  "icao": "ZBAA",
   "picks": [
     {
-      "icao": "VNKT",
+      "icao": "ZBAA",
       "role": "hub",
-      "name": "Tribhuvan International Airport",
-      "city": "Kathmandu",
-      "country": "NP",
-      "elev": 1338,
-      "rwy": 3350,
-      "score": 49.3,
+      "name": "Beijing Capital International Airport",
+      "city": "Beijing",
+      "country": "CN",
+      "elev": 35,
+      "rwy": 3800,
+      "score": 27.7,
+      "weather": {
+        "text": "多云",
+        "temp": -8,
+        "cloud": 74,
+        "vis": 19780,
+        "wind": 27,
+        "isDay": true,
+        "code": 2
+      },
+      "photo": "images/airports/ZBAA.jpg"
+    },
+    {
+      "icao": "VQPR",
+      "role": "challenge",
+      "name": "Paro International Airport",
+      "city": "Paro",
+      "country": "BT",
+      "elev": 2245,
+      "rwy": 2265,
+      "score": 63.2,
       "weather": {
         "text": "晴",
-        "temp": 11,
+        "temp": 7,
         "cloud": 0,
-        "vis": 9220,
+        "vis": 20620,
         "wind": 2,
         "isDay": true,
         "code": 0
       },
-      "photo": "images/airports/VNKT.jpg"
-    },
-    {
-      "icao": "ZPPP",
-      "role": "challenge",
-      "name": "Kunming Changshui International Airport",
-      "city": "Kunming",
-      "country": "CN",
-      "elev": 2104,
-      "rwy": 4500,
-      "score": 130.8,
-      "weather": {
-        "text": "大部晴朗",
-        "temp": 14,
-        "cloud": 27,
-        "vis": 29100,
-        "wind": 18,
-        "isDay": true,
-        "code": 1
-      },
-      "photo": "images/airports/ZPPP.jpg"
+      "photo": "images/airports/VQPR.jpg"
     },
     {
       "icao": "PAJN",
@@ -55,23 +55,20 @@ const TODAY_AUTO = {
       "country": "US",
       "elev": 6,
       "rwy": 2700,
-      "score": -22.3,
+      "score": 3.4,
       "weather": {
-        "text": "阴",
+        "text": "大部晴朗",
         "temp": -1,
-        "cloud": 98,
-        "vis": 78760,
-        "wind": 11,
+        "cloud": 41,
+        "vis": 75320,
+        "wind": 10,
         "isDay": false,
-        "code": 3
+        "code": 1
       },
       "photo": "images/airports/PAJN.jpg"
     }
   ],
   "history": [
-    "ZGGG",
-    "LXGB",
-    "ESNS",
     "ZSSS",
     "KASE",
     "PAJN",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "PAJN",
     "VNKT",
     "ZPPP",
+    "PAJN",
+    "ZBAA",
+    "VQPR",
     "PAJN"
   ]
 };
