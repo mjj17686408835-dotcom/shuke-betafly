@@ -3,49 +3,49 @@
    字段：date 北京日期 / picks 三个方案（role: hub 好飞 / challenge 挑战 / scenic 风景）
         weather 当时的天气 / history 最近推过的机场 */
 const TODAY_AUTO = {
-  "date": "2026-12-31",
-  "generated": "2026-12-31T02:00:20.790Z",
-  "icao": "ZBAA",
+  "date": "2027-01-01",
+  "generated": "2027-01-01T02:17:53.874Z",
+  "icao": "ZGGG",
   "picks": [
     {
-      "icao": "ZBAA",
+      "icao": "ZGGG",
       "role": "hub",
-      "name": "Beijing Capital International Airport",
-      "city": "Beijing",
+      "name": "Guangzhou Baiyun International Airport",
+      "city": "Guangzhou (Huadu)",
       "country": "CN",
-      "elev": 35,
+      "elev": 15,
       "rwy": 3800,
-      "score": 27.7,
+      "score": 90.5,
       "weather": {
-        "text": "多云",
-        "temp": -8,
-        "cloud": 74,
-        "vis": 19780,
-        "wind": 27,
+        "text": "阴",
+        "temp": 13,
+        "cloud": 90,
+        "vis": 18500,
+        "wind": 17,
         "isDay": true,
-        "code": 2
+        "code": 3
       },
-      "photo": "images/airports/ZBAA.jpg"
+      "photo": "images/airports/ZGGG.jpg"
     },
     {
-      "icao": "VQPR",
+      "icao": "LXGB",
       "role": "challenge",
-      "name": "Paro International Airport",
-      "city": "Paro",
-      "country": "BT",
-      "elev": 2245,
-      "rwy": 2265,
-      "score": 63.2,
+      "name": "Gibraltar Airport",
+      "city": "Gibraltar",
+      "country": "GI",
+      "elev": 4,
+      "rwy": 1829,
+      "score": 110.1,
       "weather": {
         "text": "晴",
         "temp": 7,
         "cloud": 0,
-        "vis": 20620,
-        "wind": 2,
-        "isDay": true,
+        "vis": 41640,
+        "wind": 6,
+        "isDay": false,
         "code": 0
       },
-      "photo": "images/airports/VQPR.jpg"
+      "photo": "images/airports/LXGB.jpg"
     },
     {
       "icao": "PAJN",
@@ -55,23 +55,20 @@ const TODAY_AUTO = {
       "country": "US",
       "elev": 6,
       "rwy": 2700,
-      "score": 3.4,
+      "score": -63,
       "weather": {
-        "text": "大部晴朗",
-        "temp": -1,
-        "cloud": 41,
-        "vis": 75320,
+        "text": "阵雨",
+        "temp": 1,
+        "cloud": 88,
+        "vis": 7020,
         "wind": 10,
         "isDay": false,
-        "code": 1
+        "code": 80
       },
       "photo": "images/airports/PAJN.jpg"
     }
   ],
   "history": [
-    "ZSSS",
-    "KASE",
-    "PAJN",
     "ZWWW",
     "NZQN",
     "PAJN",
@@ -98,6 +95,9 @@ const TODAY_AUTO = {
     "PAJN",
     "ZBAA",
     "VQPR",
+    "PAJN",
+    "ZGGG",
+    "LXGB",
     "PAJN"
   ]
 };
